@@ -448,7 +448,7 @@ así no se puede inflar con repos de amigos. La raíz premia aportar en varios p
 <li><b>Revisiones.</b> Revisiones de PR hechas en los últimos 12 meses, según GitHub.</li>
 </ol>
 <h2>Impacto</h2>
-<p>Cada parte se pasa a percentil (qué parte de los perfiles queda en ese valor o por debajo) y se combina:
+<p>Cada parte se pasa a percentil entre los perfiles que tienen algo en esa parte (qué parte de ellos queda en ese valor o por debajo) y se combina:
 <code>Impacto = 100 × ({w['contrib']} × aportes + {w['build']} × proyectos + {w['reviews']} × revisiones)</code>.
 Un valor de 0 en una parte da 0 en esa parte.</p>
 <h2>Listas especiales</h2>

@@ -32,19 +32,22 @@ def stars_total(profile: dict) -> int:
 
 
 def percentiles(values: dict[str, float]) -> dict[str, float]:
-    """Share of profiles at or below this value. Zero stays zero, so having
-    anything at all counts, and ties get the same percentile."""
-    ordered = sorted(values.values())
+    """Percentile among the profiles that have something in this part.
+
+    Most profiles have 0 reviews or 0 stars. Ranking against everyone would put
+    a handful of reviews at the 95th percentile, so zeros are left out: 0 stays
+    0, the lowest value above 0 is close to 0 and the best value is 1."""
+    nonzero = sorted(v for v in values.values() if v > 0)
+    n = len(nonzero)
     out = {}
-    n = len(ordered)
     for login, v in values.items():
-        if v <= 0 or n == 0:
+        if v <= 0:
             out[login] = 0.0
             continue
         lo, hi = 0, n
-        while lo < hi:  # first index with ordered[i] > v
+        while lo < hi:  # first index with nonzero[i] > v
             mid = (lo + hi) // 2
-            if ordered[mid] <= v:
+            if nonzero[mid] <= v:
                 lo = mid + 1
             else:
                 hi = mid
