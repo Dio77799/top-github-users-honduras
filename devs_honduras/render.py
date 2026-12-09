@@ -474,6 +474,9 @@ Un valor de 0 en una parte da 0 en esa parte.</p>
     def extras(self) -> None:
         for name in ("style.css", "app.js", "favicon.svg"):
             shutil.copy(STATIC / name, self.out / name)
+        # Search engine ownership files (Google Search Console, Bing) live at the site root.
+        for proof in list(STATIC.glob("google*.html")) + list(STATIC.glob("BingSiteAuth.xml")):
+            shutil.copy(proof, self.out / proof.name)
         (self.out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {self.url('sitemap.xml')}\n", encoding="utf-8")
         today = dt.date.today().isoformat()
         urls = "".join(f"<url><loc>{e(self.url(p))}</loc><lastmod>{today}</lastmod></url>" for p in sorted(set(self.pages)))
