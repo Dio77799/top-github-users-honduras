@@ -49,6 +49,16 @@ def slug(text: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", s).strip("-") or "otro"
 
 
+# Small inline icons instead of emoji or symbol characters.
+STAR = ('<svg class="i-star" viewBox="0 0 16 16" role="img" aria-label="estrellas">'
+        '<path d="M8 1.2l2 4.2 4.6.6-3.4 3.2.9 4.6L8 11.5l-4.1 2.3.9-4.6L1.4 6l4.6-.6z"/></svg>')
+# The five stars of the flag, as the site mark.
+MARK = ('<svg class="mark" viewBox="0 0 40 24" aria-hidden="true">'
+        '<rect width="40" height="24" rx="6" class="mark-bg"/>'
+        '<g class="mark-stars"><circle cx="20" cy="12" r="2"/><circle cx="13" cy="8.5" r="1.6"/>'
+        '<circle cx="13" cy="15.5" r="1.6"/><circle cx="27" cy="8.5" r="1.6"/><circle cx="27" cy="15.5" r="1.6"/></g></svg>')
+
+
 def ld_json(data) -> str:
     """JSON for a script tag. '<', '>' and '&' become escapes, so text like
     '</script>' or '<!--' inside a name cannot change how the tag parses."""
@@ -114,7 +124,7 @@ class Site:
 </head>
 <body>
 <header class="top">
-  <a class="brand" href="{r}index.html"><span class="stars" aria-hidden="true">✦</span> {SITE_NAME}</a>
+  <a class="brand" href="{r}index.html">{MARK}<span>{SITE_NAME}</span></a>
   <nav>
     <a href="{r}index.html">Rankings</a>
     <a href="{r}ciudades/index.html">Ciudades</a>
@@ -155,7 +165,7 @@ class Site:
             bits.append("aportó a " + ", ".join(e(x["repo"]) for x in ext))
         if q["repos"] and q["repos"][0]["stars"] > 0:
             r = q["repos"][0]
-            bits.append(f"creó {e(r['name'])} ({fmt(r['stars'])} ★)")
+            bits.append(f"creó {e(r['name'])} ({fmt(r['stars'])} estrellas)")
         if q["reviews_last_year"]:
             bits.append(f"{fmt(q['reviews_last_year'])} revisiones en el año")
         return " · ".join(bits)
@@ -314,12 +324,12 @@ class Site:
         repos = [r for r in q["repos"] if r["stars"] > 0][:8] or q["repos"][:4]
         repo_rows = "".join(
             f"""<li><a href="https://github.com/{quote(q['login'])}/{quote(r['name'])}">{e(r['name'])}</a>
-  <span class="tag">{e(r['language'] or '')}</span> <b>{fmt(r['stars'])} ★</b><p>{e(r['description'])}</p></li>"""
+  <span class="tag">{e(r['language'] or '')}</span> <b>{fmt(r['stars'])}{STAR}</b><p>{e(r['description'])}</p></li>"""
             for r in repos
         )
         ext_rows = "".join(
             f"""<li><a href="https://github.com/{e(x['repo'])}/pulls?q=is%3Apr+is%3Amerged+author%3A{quote(q['login'])}">{e(x['repo'])}</a>
-  <span class="tag">{e(x.get('language') or '')}</span> {fmt(x['merged'])} PR{'s' if x['merged'] != 1 else ''} fusionado{'s' if x['merged'] != 1 else ''} · {fmt(x['stars'])} ★</li>"""
+  <span class="tag">{e(x.get('language') or '')}</span> {fmt(x['merged'])} PR{'s' if x['merged'] != 1 else ''} fusionado{'s' if x['merged'] != 1 else ''} · {fmt(x['stars'])}{STAR}</li>"""
             for x in q["external"][:12]
         )
         badge = (
@@ -403,7 +413,7 @@ class Site:
     def projects(self, rows: list[dict]) -> None:
         items = "".join(
             f"""<li><div><a href="https://github.com/{quote(r['owner'])}/{quote(r['name'])}">{e(r['owner'])}/{e(r['name'])}</a>
-  <span class="tag">{e(r['language'] or '')}</span><p>{e(r['description'])}</p></div><b>{fmt(r['stars'])} ★</b></li>"""
+  <span class="tag">{e(r['language'] or '')}</span><p>{e(r['description'])}</p></div><b>{fmt(r['stars'])}{STAR}</b></li>"""
             for r in rows
         )
         self.write(
