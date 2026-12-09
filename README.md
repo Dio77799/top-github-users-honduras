@@ -62,6 +62,12 @@ proyectos de otras personas, estrellas en proyectos propios y revisiones de cód
 lenguaje, una página por perfil y la lista de proyectos open source hechos en Honduras. Para aparecer, pon Honduras o tu
 ciudad en la ubicación de tu perfil de GitHub. Los issues y PRs en español son bienvenidos.
 
+## Contributors
+
+Thank you to everyone who helps build this project. When your pull request is merged, a maintainer adds you here with what you did.
+
+- [@Dio77799](https://github.com/Dio77799): author and maintainer
+
 ## License
 
 MIT
