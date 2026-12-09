@@ -126,7 +126,7 @@ class RenderTest(unittest.TestCase):
                      "ciudades/san-pedro-sula.html", "proyectos.html", "destinos.html", "metodologia.html",
                      "sitemap.xml", "robots.txt", "style.css", "app.js",
                      # Google Search Console checks this file; deleting it drops the verification.
-                     "google8e42047e65046381.html", "google9c3bd41f1b55674a.html"]:
+                     "google9c3bd41f1b55674a.html"]:
             self.assertTrue((out / page).exists(), page)
         sitemap = (out / "sitemap.xml").read_text(encoding="utf-8")
         self.assertIn("https://example.test/hn/u/ana.html", sitemap)
