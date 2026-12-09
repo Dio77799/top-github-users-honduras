@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
 import datetime as dt
 import html
 import json
@@ -50,13 +51,25 @@ def slug(text: str) -> str:
 
 
 # Small inline icons instead of emoji or symbol characters.
-STAR = ('<svg class="i-star" viewBox="0 0 16 16" role="img" aria-label="estrellas">'
+STAR = ('<svg class="i-star" viewBox="0 0 16 16" width="14" height="14" role="img" aria-label="estrellas">'
         '<path d="M8 1.2l2 4.2 4.6.6-3.4 3.2.9 4.6L8 11.5l-4.1 2.3.9-4.6L1.4 6l4.6-.6z"/></svg>')
 # The five stars of the flag, as the site mark.
-MARK = ('<svg class="mark" viewBox="0 0 40 24" aria-hidden="true">'
+MARK = ('<svg class="mark" viewBox="0 0 40 24" width="34" height="21" aria-hidden="true">'
         '<rect width="40" height="24" rx="6" class="mark-bg"/>'
         '<g class="mark-stars"><circle cx="20" cy="12" r="2"/><circle cx="13" cy="8.5" r="1.6"/>'
         '<circle cx="13" cy="15.5" r="1.6"/><circle cx="27" cy="8.5" r="1.6"/><circle cx="27" cy="15.5" r="1.6"/></g></svg>')
+
+
+def asset_version() -> str:
+    """Short hash of the CSS and JS, added to their links so browsers never
+    keep an old stylesheet after a redesign."""
+    digest = hashlib.sha256()
+    for name in ("style.css", "app.js"):
+        digest.update((STATIC / name).read_bytes())
+    return digest.hexdigest()[:10]
+
+
+ASSET_VERSION = asset_version()
 
 
 def ld_json(data) -> str:
@@ -119,7 +132,8 @@ class Site:
 <meta property="og:url" content="{e(canonical)}">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="{r}favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="{r}style.css">
+<link rel="preload" href="{r}fonts/space-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{r}style.css?v={ASSET_VERSION}">
 {ld}
 </head>
 <body>
@@ -142,7 +156,7 @@ class Site:
   <a href="{REPO_URL}">GitHub</a>: <a href="{REPO_URL}/issues?q=is%3Aopen+label%3A%22good+first+issue%22">ayuda a mejorarlo</a>.
   ¿No quieres aparecer? <a href="{REPO_URL}/issues/new?template=remove-me.yml">Pide que te quitemos</a>.</p>
 </footer>
-<script src="{r}app.js" defer></script>
+<script src="{r}app.js?v={ASSET_VERSION}" defer></script>
 </body>
 </html>
 """
@@ -484,6 +498,7 @@ Un valor de 0 en una parte da 0 en esa parte.</p>
     def extras(self) -> None:
         for name in ("style.css", "app.js", "favicon.svg"):
             shutil.copy(STATIC / name, self.out / name)
+        shutil.copytree(STATIC / "fonts", self.out / "fonts")
         # Search engine ownership files (Google Search Console, Bing) live at the site root.
         for proof in list(STATIC.glob("google*.html")) + list(STATIC.glob("BingSiteAuth.xml")):
             shutil.copy(proof, self.out / proof.name)
