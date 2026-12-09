@@ -1,0 +1,12 @@
+name: Remove me / Quitarme del ranking
+description: Leave the ranking. You are removed in the next weekly update.
+title: "Remove @"
+labels: ["remove me"]
+body:
+  - type: input
+    id: login
+    attributes:
+      label: Your GitHub login / Tu usuario de GitHub
+      description: Open this issue from that same account, so we know it is you.
+    validations:
+      required: true

@@ -1,0 +1,17 @@
+name: Data problem / Dato incorrecto
+description: A wrong city, a missing contribution, someone who is not from Honduras...
+labels: ["data"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Page / Página
+      placeholder: https://dio77799.github.io/top-github-users-honduras/u/...
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong and what you expected / Qué está mal y qué esperabas
+    validations:
+      required: true

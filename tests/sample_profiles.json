@@ -1,0 +1,149 @@
+{
+ "sample-ana": {
+  "login": "sample-ana",
+  "name": "Sample-Ana",
+  "avatar": "https://avatars.githubusercontent.com/u/0?v=4",
+  "bio": "",
+  "location": "Tegucigalpa, Honduras",
+  "city": "Tegucigalpa",
+  "company": "",
+  "website": "",
+  "created": "2015-01-01",
+  "followers": 40,
+  "public_repos": 2,
+  "repos": [
+   {
+    "name": "repo0",
+    "description": "",
+    "stars": 120,
+    "forks": 0,
+    "language": "Python",
+    "pushed": "2026-01-01"
+   },
+   {
+    "name": "repo1",
+    "description": "",
+    "stars": 8,
+    "forks": 0,
+    "language": "Python",
+    "pushed": "2026-01-01"
+   }
+  ],
+  "merged_prs_total": 4,
+  "external": [
+   {
+    "repo": "example-org/big-project",
+    "stars": 4200,
+    "language": "Go",
+    "merged": 3,
+    "last": "2026-01-01"
+   },
+   {
+    "repo": "example-org/docs",
+    "stars": 90,
+    "language": "Go",
+    "merged": 1,
+    "last": "2026-01-01"
+   }
+  ],
+  "reviews_last_year": 35,
+  "fetched": "2026-12-08T00:00:00+00:00"
+ },
+ "sample-beto": {
+  "login": "sample-beto",
+  "name": "Sample-Beto",
+  "avatar": "https://avatars.githubusercontent.com/u/0?v=4",
+  "bio": "",
+  "location": "San Pedro Sula, Honduras",
+  "city": "San Pedro Sula",
+  "company": "",
+  "website": "",
+  "created": "2025-03-01",
+  "followers": 4,
+  "public_repos": 1,
+  "repos": [
+   {
+    "name": "repo0",
+    "description": "",
+    "stars": 15,
+    "forks": 0,
+    "language": "Python",
+    "pushed": "2026-01-01"
+   }
+  ],
+  "merged_prs_total": 1,
+  "external": [
+   {
+    "repo": "example-org/big-project",
+    "stars": 4200,
+    "language": "Go",
+    "merged": 1,
+    "last": "2026-01-01"
+   }
+  ],
+  "reviews_last_year": 0,
+  "fetched": "2026-12-08T00:00:00+00:00"
+ },
+ "sample-carla": {
+  "login": "sample-carla",
+  "name": "Sample-Carla",
+  "avatar": "https://avatars.githubusercontent.com/u/0?v=4",
+  "bio": "",
+  "location": "La Ceiba, Honduras",
+  "city": "La Ceiba",
+  "company": "",
+  "website": "",
+  "created": "2015-01-01",
+  "followers": 10,
+  "public_repos": 2,
+  "repos": [
+   {
+    "name": "repo0",
+    "description": "",
+    "stars": 2,
+    "forks": 0,
+    "language": "Python",
+    "pushed": "2026-01-01"
+   },
+   {
+    "name": "repo1",
+    "description": "",
+    "stars": 1,
+    "forks": 0,
+    "language": "Python",
+    "pushed": "2026-01-01"
+   }
+  ],
+  "merged_prs_total": 0,
+  "external": [],
+  "reviews_last_year": 3,
+  "fetched": "2026-12-08T00:00:00+00:00"
+ },
+ "sample-dani": {
+  "login": "sample-dani",
+  "name": "Sample-Dani",
+  "avatar": "https://avatars.githubusercontent.com/u/0?v=4",
+  "bio": "",
+  "location": "Honduras, Honduras",
+  "city": "Honduras",
+  "company": "",
+  "website": "",
+  "created": "2015-01-01",
+  "followers": 0,
+  "public_repos": 1,
+  "repos": [
+   {
+    "name": "repo0",
+    "description": "",
+    "stars": 0,
+    "forks": 0,
+    "language": "Python",
+    "pushed": "2026-01-01"
+   }
+  ],
+  "merged_prs_total": 0,
+  "external": [],
+  "reviews_last_year": 0,
+  "fetched": "2026-12-08T00:00:00+00:00"
+ }
+}

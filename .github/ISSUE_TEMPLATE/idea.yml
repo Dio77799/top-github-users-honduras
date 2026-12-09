@@ -1,0 +1,10 @@
+name: Idea
+description: A new view, a better score, a design fix.
+labels: ["idea"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you add and who does it help? / ¿Qué agregarías y a quién le sirve?
+    validations:
+      required: true
