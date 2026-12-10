@@ -94,5 +94,12 @@ jobs:
         run: |
           curl -fsS "${SITE}sitemap.xml" | grep -o '<loc>[^<]*</loc>' | sed 's/<[^>]*>//g' | head -9000 \
             | python3 -c 'import json,os,sys; u=[l.strip() for l in sys.stdin if l.strip()]; print(json.dumps({"host":"dio77799.github.io","key":os.environ["KEY"],"keyLocation":os.environ["SITE"]+"indexnow-"+os.environ["KEY"]+".txt","urlList":u}))' > body.json
-          curl -sS -o /dev/null -w "IndexNow %{http_code}\n" -H "Content-Type: application/json; charset=utf-8" \
-            --data @body.json https://api.indexnow.org/indexnow
+          # Pages can take a minute to serve the new key file; IndexNow answers 403 until it can read it.
+          for i in 1 2 3 4 5; do
+            code=$(curl -sS -o /dev/null -w "%{http_code}" -H "Content-Type: application/json; charset=utf-8" \
+              --data @body.json https://api.indexnow.org/indexnow)
+            echo "IndexNow attempt $i: $code"
+            case "$code" in 200|202) exit 0 ;; esac
+            sleep 60
+          done
+          echo "::warning::IndexNow did not accept the ping (last answer $code)"
