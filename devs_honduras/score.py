@@ -106,6 +106,7 @@ def rankings(people: list[dict], size: int = 100) -> dict[str, list[dict]]:
         "reviews": top(lambda q: q["reviews_last_year"]),
         "gems": top(lambda q: q["impact"], lambda q: q["followers"] < HIDDEN_GEM_MAX_FOLLOWERS),
         "new": top(lambda q: q["impact"], lambda q: q["new"]),
+        "followers": top(lambda q: q["followers"]),
     }
 
 

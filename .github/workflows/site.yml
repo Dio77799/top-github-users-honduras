@@ -80,3 +80,19 @@ jobs:
       - id: retry
         if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v5
+  # Tells Bing, Yandex and other IndexNow engines which pages changed. Google does not use
+  # IndexNow: it reads sitemap.xml from Search Console.
+  indexnow:
+    needs: deploy
+    if: always() && needs.deploy.result == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ping IndexNow
+        env:
+          SITE: https://dio77799.github.io/top-github-users-honduras/
+          KEY: e1254502fa2a7b027a78895e16ca436c
+        run: |
+          curl -fsS "${SITE}sitemap.xml" | grep -o '<loc>[^<]*</loc>' | sed 's/<[^>]*>//g' | head -9000 \
+            | python3 -c 'import json,os,sys; u=[l.strip() for l in sys.stdin if l.strip()]; print(json.dumps({"host":"dio77799.github.io","key":os.environ["KEY"],"keyLocation":os.environ["SITE"]+"indexnow-"+os.environ["KEY"]+".txt","urlList":u}))' > body.json
+          curl -sS -o /dev/null -w "IndexNow %{http_code}\n" -H "Content-Type: application/json; charset=utf-8" \
+            --data @body.json https://api.indexnow.org/indexnow

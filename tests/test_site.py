@@ -136,6 +136,25 @@ class RenderTest(unittest.TestCase):
         self.assertIn('hreflang="en"', index)
         self.assertIn('"FAQPage"', index)
 
+    def test_ranking_pages_each_have_their_own_list(self):
+        out, _ = self.build({
+            "ana": person("ana", stars=[30], external=[("big/repo", 2000, 2)], followers=5),
+            "beto": person("beto", stars=[400], followers=900, reviews=12),
+        })
+        sitemap = (out / "sitemap.xml").read_text(encoding="utf-8")
+        for path, *_ in render.RANKING_PAGES + [("rankings.html",)]:
+            self.assertTrue((out / path).exists(), path)
+            self.assertIn(f"https://example.test/hn/{path}", sitemap)
+        seguidos = (out / "mas-seguidos.html").read_text(encoding="utf-8")
+        self.assertLess(seguidos.index("@beto"), seguidos.index("@ana"))  # 900 seguidores antes que 5
+        self.assertIn("Beto (@beto), con 900 seguidores", seguidos)
+        self.assertIn('"FAQPage"', seguidos)
+        titles = {(out / path).read_text(encoding="utf-8").split("<title>")[1].split("</title>")[0]
+                  for path, *_ in render.RANKING_PAGES}
+        self.assertEqual(len(titles), len(render.RANKING_PAGES))  # ninguna página repite el título de otra
+        key = next(render.STATIC.glob("indexnow-*.txt"))
+        self.assertEqual((out / key.name).read_text(), key.stem.removeprefix("indexnow-"))
+
     def test_profile_text_is_escaped(self):
         evil = '<script>alert(1)</script>"><img src=x onerror=alert(2)>'
         out, _ = self.build({"eve": person("eve", stars=[10], bio=evil)})

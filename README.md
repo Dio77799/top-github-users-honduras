@@ -15,12 +15,29 @@ The formula is public and explained on the site ([Cómo se calcula](https://dio7
 
 | Page | What it shows |
 |---|---|
-| Rankings | Impact, open source contributions, original projects, reviewers, hidden gems (high impact, few followers) and new talent |
+| Rankings | Impact, most followed, open source contributions, original projects, reviewers, hidden gems (high impact, few followers) and new talent, each on its own page |
 | Profile pages | Where each person got PRs merged, their best projects and a badge for their README |
 | Cities | Top GitHub users in Tegucigalpa, San Pedro Sula, La Ceiba, Comayagua and more |
 | Languages | Top developers in Honduras per language |
 | Projects | The most starred open source projects made in Honduras |
 | Where we contribute | Outside projects where people from Honduras have merged PRs, a good place to find your first contribution |
+
+## En español
+
+Ranking de **usuarios top de GitHub en Honduras**: programadores y desarrolladores hondureños ordenados por impacto real,
+no por commits. Listas:
+
+- [Top GitHub users de Honduras por impacto](https://dio77799.github.io/top-github-users-honduras/)
+- [Usuarios de GitHub más seguidos de Honduras](https://dio77799.github.io/top-github-users-honduras/mas-seguidos.html)
+- [Contribuidores open source de Honduras](https://dio77799.github.io/top-github-users-honduras/open-source.html)
+- [Desarrolladores de Honduras con más estrellas en GitHub](https://dio77799.github.io/top-github-users-honduras/mas-estrellas.html)
+- [Revisores de código de Honduras](https://dio77799.github.io/top-github-users-honduras/revisores-de-codigo.html)
+- [Programadores de Honduras por descubrir](https://dio77799.github.io/top-github-users-honduras/joyas-ocultas.html)
+- [Talento nuevo de Honduras en GitHub](https://dio77799.github.io/top-github-users-honduras/talento-nuevo.html)
+- [Por ciudad: Tegucigalpa, San Pedro Sula, La Ceiba y más](https://dio77799.github.io/top-github-users-honduras/ciudades/index.html) · [Por lenguaje](https://dio77799.github.io/top-github-users-honduras/lenguajes/index.html)
+- [Proyectos open source hechos en Honduras](https://dio77799.github.io/top-github-users-honduras/proyectos.html)
+
+Para aparecer: escribe Honduras o tu ciudad en la ubicación de tu perfil de GitHub y ten al menos un repo público.
 
 ## How to show up
 

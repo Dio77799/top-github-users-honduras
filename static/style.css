@@ -177,3 +177,4 @@ ol.list li { display: flex; justify-content: space-between; gap: 1rem; align-ite
   .metric b, .metric span { display: inline; margin-right: 0.35rem; }
   .metric b { font-size: 1.05rem; }
 }
+ul.links{padding-left:20px;line-height:1.9}

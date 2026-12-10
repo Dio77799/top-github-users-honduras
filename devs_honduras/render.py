@@ -36,7 +36,66 @@ METRIC_LABEL = {
     "contrib": "Aportes",
     "stars_total": "Estrellas",
     "reviews_last_year": "Revisiones",
+    "followers": "Seguidores",
 }
+
+# One page per ranking, each answering a different search: who has most followers, who
+# contributes to open source, who has the most starred projects, and so on. Every page has
+# its own list, text and questions, so none of them repeats the home page.
+RANKING_PAGES = [
+    ("mas-seguidos.html", "followers", "followers",
+     "Usuarios de GitHub más seguidos de Honduras",
+     "Los desarrolladores hondureños con más seguidores en GitHub.",
+     "Seguidores no es lo mismo que impacto: aquí está quién tiene más audiencia. El ranking principal ordena por lo que "
+     "cada persona construye y aporta.",
+     [("¿Quién es el usuario de GitHub con más seguidores en Honduras?",
+       "Hoy es {top}, con {value} seguidores. La lista se actualiza cada lunes."),
+      ("¿Por qué el ranking principal no ordena por seguidores?",
+       "Porque los seguidores miden audiencia, no trabajo. El ranking principal mira PRs aceptados en proyectos ajenos, "
+       "estrellas en proyectos propios y revisiones de código.")]),
+    ("open-source.html", "contrib", "contrib",
+     "Contribuidores open source de Honduras",
+     "Desarrolladores de Honduras con más pull requests aceptados en proyectos open source de otras personas.",
+     "Cuenta PRs fusionados en repos ajenos, con más peso cuando el proyecto tiene más estrellas. Los PRs a repos propios "
+     "no suman aquí.",
+     [("¿Quién aporta más al open source desde Honduras?",
+       "Según los PRs fusionados en proyectos de otras personas, hoy es {top}. Puedes ver en qué proyectos aporta en su perfil."),
+      ("¿Cómo empiezo a contribuir al open source?",
+       "Busca issues con la etiqueta good first issue en proyectos que uses, comenta antes de empezar y sigue el "
+       "CONTRIBUTING del repo. Cada PR que se fusione cuenta en este ranking.")]),
+    ("mas-estrellas.html", "build", "stars_total",
+     "Desarrolladores de Honduras con más estrellas en GitHub",
+     "Programadores hondureños cuyos proyectos propios suman más estrellas en GitHub, sin contar forks.",
+     "Suma las estrellas de los repos propios de cada persona. Los forks no cuentan.",
+     [("¿Qué desarrollador de Honduras tiene más estrellas en GitHub?",
+       "Hoy es {top}, con {value} estrellas en proyectos propios."),
+      ("¿Cuáles son los proyectos open source más populares hechos en Honduras?",
+       "Están en la página de proyectos, ordenados por estrellas.")]),
+    ("revisores-de-codigo.html", "reviews", "reviews_last_year",
+     "Revisores de código de Honduras en GitHub",
+     "Desarrolladores de Honduras que más revisiones de código hicieron en GitHub en los últimos 12 meses.",
+     "Revisar código es trabajo que casi nadie ve. Esta lista cuenta las revisiones de pull requests del último año.",
+     [("¿Quién revisa más código en GitHub desde Honduras?",
+       "En los últimos 12 meses, {top}, con {value} revisiones."),
+      ("¿Por qué cuentan las revisiones?",
+       "Porque mantener un proyecto también es revisar lo que otros envían. Pesan el 15% del impacto.")]),
+    ("joyas-ocultas.html", "gems", "impact",
+     "Programadores de Honduras por descubrir",
+     "Desarrolladores hondureños con mucho impacto en GitHub y todavía pocos seguidores.",
+     f"Impacto alto y menos de {score.HIDDEN_GEM_MAX_FOLLOWERS} seguidores: gente que vale la pena seguir antes que el resto.",
+     [("¿Qué es una joya oculta en este ranking?",
+       f"Una persona con impacto real y menos de {score.HIDDEN_GEM_MAX_FOLLOWERS} seguidores. Hoy encabeza la lista {{top}}."),
+      ("¿Sirve para buscar talento en Honduras?",
+       "Sí: cada perfil muestra en qué proyectos aporta y en qué lenguajes trabaja.")]),
+    ("talento-nuevo.html", "new", "impact",
+     "Talento nuevo de Honduras en GitHub",
+     f"Desarrolladores de Honduras con cuentas de GitHub de menos de {score.NEW_TALENT_YEARS} años, ordenados por impacto.",
+     f"Cuentas creadas en los últimos {score.NEW_TALENT_YEARS} años. Para estudiantes y gente que recién empieza.",
+     [("¿Quiénes son los desarrolladores nuevos con más impacto en Honduras?",
+       "Hoy encabeza la lista {top}."),
+      ("Soy estudiante, ¿cómo aparezco?",
+       "Escribe Honduras o tu ciudad en la ubicación de tu perfil y ten al menos un repo público. Entras el lunes siguiente.")]),
+]
 
 
 def e(text) -> str:
@@ -141,6 +200,7 @@ class Site:
   <a class="brand" href="{r}index.html">{MARK}<span>{SITE_NAME}</span></a>
   <nav>
     <a href="{r}index.html">Rankings</a>
+    <a href="{r}rankings.html">Todas las listas</a>
     <a href="{r}ciudades/index.html">Ciudades</a>
     <a href="{r}lenguajes/index.html">Lenguajes</a>
     <a href="{r}proyectos.html">Proyectos</a>
@@ -206,6 +266,45 @@ class Site:
 
     # ---------- pages ----------
 
+    def ranking_pages(self, ranks: dict[str, list[dict]]) -> None:
+        others = "".join(f'<li><a href="{path}">{e(title)}</a></li>' for path, _, _, title, *_ in RANKING_PAGES)
+        for path, key, metric, title, description, hint, questions in RANKING_PAGES:
+            rows = ranks.get(key, [])
+            top = f"{rows[0]['name'] or rows[0]['login']} (@{rows[0]['login']})" if rows else "nadie todavía"
+            value = fmt(rows[0][metric]) if rows else "0"
+            qa = [(q, a.format(top=top, value=value)) for q, a in questions]
+            faq = '<section class="faq"><h2>Preguntas frecuentes</h2>' + "".join(
+                f"<details><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q, a in qa) + "</section>"
+            body = f"""
+<h1>{e(title)}</h1>
+<p class="sub">{e(description)} {fmt(len(rows))} perfiles, actualizado el {e(self.updated)}.</p>
+<p class="hint">{e(hint)} <a href="metodologia.html">Cómo se calcula</a> · <a href="index.html">Ranking principal por impacto</a>.</p>
+{self.table(rows, metric, 0)}
+{faq}
+<section><h2>Otras listas de Honduras en GitHub</h2><ul class="links">{others}</ul></section>
+"""
+            self.write(path, body, title=f"{title} | Top GitHub Users Honduras", description=description, depth=0,
+                       jsonld=[{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+                           {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in qa]},
+                           {"@context": "https://schema.org", "@type": "ItemList", "name": title, "itemListElement": [
+                               {"@type": "ListItem", "position": i, "url": self.url(f"u/{quote(q['login'])}.html"),
+                                "name": q["name"] or q["login"]} for i, q in enumerate(rows[:50], 1)]}])
+        lista = "".join(f'<li><a href="{path}">{e(title)}</a>: {e(description)}</li>'
+                        for path, _, _, title, description, *_ in RANKING_PAGES)
+        self.write(
+            "rankings.html",
+            f"""<h1>Rankings de GitHub en Honduras</h1>
+<p class="sub">Todas las listas de desarrolladores y programadores de Honduras en GitHub, cada una con su criterio.</p>
+<ul class="links"><li><a href="index.html">Top GitHub users de Honduras por impacto</a>: el ranking principal.</li>{lista}
+<li><a href="ciudades/index.html">Por ciudad</a>: Tegucigalpa, San Pedro Sula, La Ceiba y más.</li>
+<li><a href="lenguajes/index.html">Por lenguaje</a>: Python, JavaScript, Java, Go y más.</li>
+<li><a href="proyectos.html">Proyectos open source hechos en Honduras</a>.</li></ul>""",
+            title="Rankings de GitHub en Honduras: todas las listas | Top GitHub Users Honduras",
+            description="Todas las listas de desarrolladores de Honduras en GitHub: por impacto, seguidores, open source, "
+                        "estrellas, revisiones, ciudad y lenguaje.",
+            depth=0,
+        )
+
     def index(self, ranks: dict[str, list[dict]]) -> None:
         total = len(self.people)
         cities = len({q["city"] for q in self.people})
@@ -227,7 +326,7 @@ class Site:
         body = f"""
 <section class="hero">
   <h1>Top GitHub users de Honduras</h1>
-  <p class="sub">Usuarios top de GitHub en Honduras (HN), ordenados por impacto real. <a href="en/index.html" hreflang="en">English version</a>.</p>
+  <p class="sub">Usuarios top de GitHub en Honduras (HN): programadores y desarrolladores hondureños ordenados por impacto real. <a href="rankings.html">Ver todas las listas</a>. <a href="en/index.html" hreflang="en">English version</a>.</p>
   <p>Un ranking que mira el valor de lo que se construye, no la cantidad de commits: aportes que otros proyectos aceptaron,
   proyectos propios que la gente usa y revisiones de código. Con fórmula pública y
   <a href="metodologia.html">explicada paso a paso</a>.</p>
@@ -249,7 +348,7 @@ class Site:
         self.write(
             "index.html",
             body,
-            title="Top GitHub Users Honduras: ranking de usuarios top de GitHub en Honduras (HN)",
+            title="Top GitHub Users Honduras: ranking de programadores y desarrolladores hondureños en GitHub (HN)",
             description=f"Top GitHub users de Honduras: ranking de {fmt(total)} usuarios y desarrolladores de GitHub en Honduras (HN) por impacto real: aportes open source, proyectos con estrellas y revisiones de código. Tegucigalpa, San Pedro Sula y más.",
             depth=0,
             alternates=self.alternates(),
@@ -500,7 +599,8 @@ Un valor de 0 en una parte da 0 en esa parte.</p>
             shutil.copy(STATIC / name, self.out / name)
         shutil.copytree(STATIC / "fonts", self.out / "fonts")
         # Search engine ownership files (Google Search Console, Bing) live at the site root.
-        for proof in list(STATIC.glob("google*.html")) + list(STATIC.glob("BingSiteAuth.xml")):
+        for proof in (list(STATIC.glob("google*.html")) + list(STATIC.glob("BingSiteAuth.xml"))
+                      + list(STATIC.glob("indexnow-*.txt"))):
             shutil.copy(proof, self.out / proof.name)
         (self.out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {self.url('sitemap.xml')}\n", encoding="utf-8")
         today = dt.date.today().isoformat()
@@ -525,6 +625,7 @@ def build(profiles: dict, out: Path, base: str, excluded: set[str] | None = None
     ranks = score.rankings(people)
     site.index(ranks)
     site.index_en(ranks)
+    site.ranking_pages(ranks)
     for q in people:
         if q["login"] in site.with_page:
             site.profile(q)
