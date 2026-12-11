@@ -16154,6 +16154,24 @@
 "reviews_last_year": 0,
 "website": ""
 },
+"Brettali": {
+"avatar": "https://avatars.githubusercontent.com/u/72576795?u=685464ad6829f5b1f0f9c390db33f75f2079456d&v=4",
+"bio": "Former game tester, scuba instructor, and game programming student. Back to building software, with a focus on QA tools, cybersecurity, and local AI.",
+"city": "Honduras",
+"company": "Depth Check Labs",
+"created": "2020-10-08",
+"external": [],
+"fetched": "2026-12-11T02:24:03.960928+00:00",
+"followers": 0,
+"location": "Honduras",
+"login": "Brettali",
+"merged_prs_total": 0,
+"name": "Brett M",
+"public_repos": 0,
+"repos": [],
+"reviews_last_year": 0,
+"website": ""
+},
 "Bruh03-OS": {
 "avatar": "https://avatars.githubusercontent.com/u/77181223?u=ddc286e8b52f5b2196a158abbd53f7339b94112a&v=4",
 "bio": "Desarrollador de software con experiencia en lenguajes OOP, desarrollo web, manejo de bases de datos y frameworks modernos.\r\n",
@@ -52476,6 +52494,49 @@
 "reviews_last_year": 0,
 "website": ""
 },
+"HelterSkelter11": {
+"avatar": "https://avatars.githubusercontent.com/u/188946387?u=debccaacd8ce8e44a1028729ddca944fac2512e3&v=4",
+"bio": "",
+"city": "San Pedro Sula",
+"company": "SMG Comercial",
+"created": "2024-11-19",
+"external": [],
+"fetched": "2026-12-11T02:24:03.960928+00:00",
+"followers": 0,
+"location": "SAN PEDRO SULA, CORTES",
+"login": "HelterSkelter11",
+"merged_prs_total": 0,
+"name": "Franklin Xavier Rodriguez Tinoco",
+"public_repos": 3,
+"repos": [
+{
+"description": "",
+"forks": 0,
+"language": "JavaScript",
+"name": "Ejercicio-Tarea",
+"pushed": "2026-05-10",
+"stars": 0
+},
+{
+"description": "",
+"forks": 0,
+"language": null,
+"name": "EcommerceReact",
+"pushed": "2025-09-16",
+"stars": 0
+},
+{
+"description": "",
+"forks": 0,
+"language": "Dart",
+"name": "ProyectoRemesa",
+"pushed": "2024-12-10",
+"stars": 0
+}
+],
+"reviews_last_year": 0,
+"website": "smgcomercial.com"
+},
 "HenryAnd04": {
 "avatar": "https://avatars.githubusercontent.com/u/107455386?u=3077fdc3e541ae0d66ee2589201590a13602bd76&v=4",
 "bio": "Desarrollador web frontend, ingeniero en informática ",
@@ -72658,6 +72719,41 @@
 "language": "JavaScript",
 "name": "Juego-Secreto",
 "pushed": "2024-03-05",
+"stars": 0
+}
+],
+"reviews_last_year": 0,
+"website": ""
+},
+"Juanda200511": {
+"avatar": "https://avatars.githubusercontent.com/u/183419491?u=02121e1feb4552f2ffb0900ec328dd4f0670a9db&v=4",
+"bio": "Programador",
+"city": "Honduras",
+"company": "",
+"created": "2024-09-30",
+"external": [],
+"fetched": "2026-12-11T02:24:03.960928+00:00",
+"followers": 0,
+"location": "Honduras",
+"login": "Juanda200511",
+"merged_prs_total": 2,
+"name": "Juan David Reyes",
+"public_repos": 2,
+"repos": [
+{
+"description": "",
+"forks": 0,
+"language": "JavaScript",
+"name": "api-biblioteca-reyes-rubio",
+"pushed": "2026-12-10",
+"stars": 1
+},
+{
+"description": "Config files for my GitHub profile.",
+"forks": 0,
+"language": null,
+"name": "Juanda200511",
+"pushed": "2024-09-30",
 "stars": 0
 }
 ],
