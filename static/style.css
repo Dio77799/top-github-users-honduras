@@ -55,8 +55,8 @@ code, pre { font-family: ui-monospace, "Cascadia Code", Consolas, monospace; fon
   font: 700 1.05rem var(--display); color: var(--ink); text-decoration: none;
 }
 .mark { flex: none; }
-.mark-bg { fill: var(--ink); }
-.mark-stars { fill: #ffffff; }
+.mark-blue, .mark-stars { fill: #00bce4; }
+.mark { border-radius: 3px; box-shadow: 0 0 0 1px rgba(0, 0, 0, .12); }
 .top nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1.2rem; font-size: 0.93rem; }
 .top nav a { color: var(--muted); text-decoration: none; }
 .top nav a:hover { color: var(--ink); }

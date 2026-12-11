@@ -112,11 +112,12 @@ def slug(text: str) -> str:
 # Small inline icons instead of emoji or symbol characters.
 STAR = ('<svg class="i-star" viewBox="0 0 16 16" width="14" height="14" role="img" aria-label="estrellas">'
         '<path d="M8 1.2l2 4.2 4.6.6-3.4 3.2.9 4.6L8 11.5l-4.1 2.3.9-4.6L1.4 6l4.6-.6z"/></svg>')
-# The five stars of the flag, as the site mark.
-MARK = ('<svg class="mark" viewBox="0 0 40 24" width="34" height="21" aria-hidden="true">'
-        '<rect width="40" height="24" rx="6" class="mark-bg"/>'
-        '<g class="mark-stars"><circle cx="20" cy="12" r="2"/><circle cx="13" cy="8.5" r="1.6"/>'
-        '<circle cx="13" cy="15.5" r="1.6"/><circle cx="27" cy="8.5" r="1.6"/><circle cx="27" cy="15.5" r="1.6"/></g></svg>')
+# The flag of Honduras as the site mark: turquoise, white, turquoise, and the
+# five stars in an X on the white band (1:2, like the official flag).
+MARK = ('<svg class="mark" viewBox="0 0 72 36" width="42" height="21" aria-hidden="true">'
+        '<defs><path id="hn-star" d="M0.000,-1.000L0.225,-0.309L0.951,-0.309L0.363,0.118L0.588,0.809L0.000,0.382L-0.588,0.809L-0.363,0.118L-0.951,-0.309L-0.225,-0.309Z"/></defs>'
+        '<rect width="72" height="36" class="mark-blue"/><rect y="12" width="72" height="12" fill="#ffffff"/>'
+        '<g class="mark-stars"><use href="#hn-star" transform="translate(36 18) scale(2.8)"/><use href="#hn-star" transform="translate(26 14.8) scale(2.8)"/><use href="#hn-star" transform="translate(26 21.2) scale(2.8)"/><use href="#hn-star" transform="translate(46 14.8) scale(2.8)"/><use href="#hn-star" transform="translate(46 21.2) scale(2.8)"/></g></svg>')
 
 
 def asset_version() -> str:
