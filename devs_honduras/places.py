@@ -24,6 +24,23 @@ SEARCH_TERMS = [
     "Villanueva Cortes",
     "Roatan",
     "Comayaguela",
+    "La Lima",
+    "Tela",
+    "Olanchito",
+    "Catacamas",
+    "Tocoa",
+    "La Esperanza",
+    "Marcala",
+    "Gracias",
+    # Some people write only the department.
+    "Francisco Morazan",
+    "Olancho",
+    "Yoro",
+    "Atlantida",
+    "Copan",
+    "Intibuca",
+    "Ocotepeque",
+    "Islas de la Bahia",
 ]
 
 # City shown on the site -> spellings people use in their location.
@@ -48,6 +65,9 @@ CITIES = {
     "Santa Bárbara": ["santa barbara"],
     "La Esperanza": ["la esperanza"],
     "Gracias": ["gracias, lempira", "gracias lempira"],
+    "La Lima": ["la lima"],
+    "Tocoa": ["tocoa"],
+    "Marcala": ["marcala"],
 }
 
 OTHER = "Honduras"
@@ -63,7 +83,13 @@ DEPARTMENTS = [
 # the location says Honduras (or HN) too.
 AMBIGUOUS = {
     "tela", "sps", "s.p.s", "tgu", "tegus", "ceiba", "la ceiba", "villanueva", "santa barbara",
-    "la esperanza", "el progreso", "distrito central",
+    "la esperanza", "el progreso", "distrito central", "la lima",
+}
+
+# Departments that, written alone, still point to Honduras. Atlántida (a city
+# in Uruguay) and Copán need Honduras or HN next to them.
+DEPARTMENTS_ALONE = {
+    "francisco morazan", "olancho", "yoro", "intibuca", "ocotepeque", "islas de la bahia", "gracias a dios",
 }
 
 
@@ -90,6 +116,8 @@ def city_of(location: str) -> str | None:
                 if name in AMBIGUOUS and not in_honduras(loc, name):
                     continue
                 return city
-    if "honduras" in loc:
+    if "honduras" in loc or re.search(r"(?<![a-z])hn(?![a-z])", loc) and re.search(r"(?<![a-z])(atlantida|copan)(?![a-z])", loc):
+        return OTHER
+    if any(re.search(rf"(?<![a-z]){d}(?![a-z])", loc) for d in DEPARTMENTS_ALONE):
         return OTHER
     return None

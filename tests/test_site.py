@@ -43,6 +43,18 @@ class PlacesTest(unittest.TestCase):
         self.assertIsNone(places.city_of("Santa Barbara, CA"))
         self.assertIsNone(places.city_of("Madrid"))
         self.assertEqual(places.city_of("Villanueva, Cortés"), "Villanueva")
+
+    def test_city_of_departments_and_new_places(self):
+        self.assertEqual(places.city_of("Olancho"), "Honduras")
+        self.assertEqual(places.city_of("Francisco Morazán"), "Honduras")
+        self.assertEqual(places.city_of("Juticalpa, Olancho"), "Juticalpa")
+        self.assertEqual(places.city_of("La Lima, Cortés"), "La Lima")
+        self.assertEqual(places.city_of("Tocoa, Colón"), "Tocoa")
+        self.assertEqual(places.city_of("Atlántida, HN"), "Honduras")
+        self.assertIsNone(places.city_of("Atlántida, Uruguay"))
+        self.assertIsNone(places.city_of("La Lima"))
+        self.assertIsNone(places.city_of("Lima, Peru"))
+        self.assertIsNone(places.city_of("Hanoi, HN"))
         self.assertEqual(places.city_of("El Progreso, Yoro"), "El Progreso")
         self.assertEqual(places.city_of("Gracias, Lempira"), "Gracias")
         self.assertIsNone(places.city_of("Villanueva, Zacatecas"))

@@ -99,22 +99,35 @@ def request(url: str, body: dict | None = None, tries: int = 4) -> dict:
     raise RuntimeError("unreachable")
 
 
+def search_query(q: str) -> tuple[set[str], int]:
+    """Logins for one search query (up to 1000) and GitHub's total count."""
+    logins: set[str] = set()
+    total = 0
+    page = 1
+    while page <= 10:
+        params = urllib.parse.urlencode({"q": q, "per_page": 100, "page": page})
+        res = request(f"{API}/search/users?{params}")
+        total = res.get("total_count", 0)
+        items = res.get("items", [])
+        logins.update(i["login"] for i in items if i.get("type") == "User")
+        time.sleep(2.2)  # the search API allows 30 requests per minute
+        if len(items) < 100:
+            break
+        page += 1
+    return logins, total
+
+
 def search_logins() -> set[str]:
     """Logins of users whose profile location names Honduras or one of its cities."""
     logins: set[str] = set()
     for term in SEARCH_TERMS:
-        for start, end in YEAR_SLICES:
-            q = f'location:"{term}" repos:>=1 created:{start}..{end}'
-            page = 1
-            while page <= 10:
-                params = urllib.parse.urlencode({"q": q, "per_page": 100, "page": page})
-                res = request(f"{API}/search/users?{params}")
-                items = res.get("items", [])
-                logins.update(i["login"] for i in items if i.get("type") == "User")
-                time.sleep(2.2)  # the search API allows 30 requests per minute
-                if len(items) < 100:
-                    break
-                page += 1
+        base = f'location:"{term}" repos:>=1'
+        found, total = search_query(base)
+        if total > len(found) and total > 1000:
+            # Over the 1000 cap: split by account creation date.
+            for start, end in YEAR_SLICES:
+                found |= search_query(f"{base} created:{start}..{end}")[0]
+        logins |= found
         print(f"  {term}: {len(logins)} logins so far", file=sys.stderr)
     return logins
 
