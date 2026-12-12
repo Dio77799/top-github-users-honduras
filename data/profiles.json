@@ -326,6 +326,11 @@
 "reviews_last_year": 0,
 "website": ""
 },
+"19930968-cmd": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "19930968-cmd",
+"skip": true
+},
 "1kevinv": {
 "avatar": "https://avatars.githubusercontent.com/u/76026927?v=4",
 "bio": "",
@@ -2958,6 +2963,11 @@
 ],
 "reviews_last_year": 0,
 "website": "https://adjeez.netlify.app/"
+},
+"AezelMasa": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "AezelMasa",
+"skip": true
 },
 "Agni19": {
 "avatar": "https://avatars.githubusercontent.com/u/25622614?u=a9b5105ca93c09a08367ec00dd707c00cb3d7f2a&v=4",
@@ -5930,6 +5940,11 @@
 ],
 "reviews_last_year": 0,
 "website": ""
+},
+"Alfred1289": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "Alfred1289",
+"skip": true
 },
 "AlfredoDDV": {
 "avatar": "https://avatars.githubusercontent.com/u/22538088?v=4",
@@ -10078,6 +10093,11 @@
 "reviews_last_year": 0,
 "website": ""
 },
+"AngellyPereira": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "AngellyPereira",
+"skip": true
+},
 "Angelmencia": {
 "avatar": "https://avatars.githubusercontent.com/u/12800069?u=94c6f896751ad9ddfff8fbdce25c4859207eac1a&v=4",
 "bio": "",
@@ -11643,6 +11663,11 @@
 ],
 "reviews_last_year": 0,
 "website": ""
+},
+"Argueta98": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "Argueta98",
+"skip": true
 },
 "Ariasover": {
 "avatar": "https://avatars.githubusercontent.com/u/11824172?u=5d022680650a5c2ecc79523a7d6cc4ae61ba18fc&v=4",
@@ -15715,6 +15740,11 @@
 "reviews_last_year": 0,
 "website": ""
 },
+"BrandonRold": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "BrandonRold",
+"skip": true
+},
 "Bratth05": {
 "avatar": "https://avatars.githubusercontent.com/u/147928804?u=538d39175151ae42252a918f28ed8fc83a974e79&v=4",
 "bio": "",
@@ -19040,6 +19070,11 @@
 "reviews_last_year": 0,
 "website": "https://www.cohorsil.hn"
 },
+"COSP209": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "COSP209",
+"skip": true
+},
 "Caazcode": {
 "avatar": "https://avatars.githubusercontent.com/u/178314396?u=ea044d6e99ffea0e8c78bad2e34cb338abe47883&v=4",
 "bio": "\r\n",
@@ -20150,6 +20185,11 @@
 "login": "Carlos-Fernando-Pineda",
 "skip": true
 },
+"Carlos2016": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "Carlos2016",
+"skip": true
+},
 "Carlos85349": {
 "avatar": "https://avatars.githubusercontent.com/u/147650880?u=9759645c1b330d7c7700cfbfe7400cd907f8938d&v=4",
 "bio": "Estudiante de Ing. en Sistemas @UNAH | Web (HTML5, Bootstrap, Javascript) · Móvil (Flutter/Dart) · Soporte TI | Abierto a pasantías y trabajo junior.",
@@ -20970,6 +21010,11 @@
 ],
 "reviews_last_year": 0,
 "website": "https://isaac-carranza.vercel.app"
+},
+"Casitex": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "Casitex",
+"skip": true
 },
 "CastellarFrank": {
 "avatar": "https://avatars.githubusercontent.com/u/1108703?v=4",
@@ -23858,6 +23903,11 @@
 ],
 "reviews_last_year": 0,
 "website": ""
+},
+"Cynthia-Nicolle-Guerrero-Alvarez": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "Cynthia-Nicolle-Guerrero-Alvarez",
+"skip": true
 },
 "D3N158": {
 "avatar": "https://avatars.githubusercontent.com/u/22032370?v=4",
@@ -33879,6 +33929,11 @@
 ],
 "reviews_last_year": 0,
 "website": ""
+},
+"Diks3D": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "Diks3D",
+"skip": true
 },
 "DilmerM": {
 "avatar": "https://avatars.githubusercontent.com/u/171178365?u=75c76cf90fc8469508adc35a23e94fa18924a9e2&v=4",
@@ -48583,6 +48638,145 @@
 "reviews_last_year": 0,
 "website": ""
 },
+"Gardonfer2019": {
+"avatar": "https://avatars.githubusercontent.com/u/54325146?u=de43f7423a9a44eaeae080a8e6e4b0209d2ae356&v=4",
+"bio": "¡Hola! Soy Gustavo, aunque todos me llaman Tavo. Soy un apasionado ingeniero en Ciencias de la Computación con una sólida experiencia en el desarrollo.",
+"city": "Catacamas",
+"company": "UNAG",
+"created": "2019-08-20",
+"external": [
+{
+"language": "JavaScript",
+"last": "2024-05-30",
+"merged": 1,
+"repo": "CarlosMatute/junta_agua",
+"stars": 0
+}
+],
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"followers": 1,
+"location": "Catacamas, Olancho",
+"login": "Gardonfer2019",
+"merged_prs_total": 1,
+"name": "Gustavo Alonso Ardon",
+"public_repos": 14,
+"repos": [
+{
+"description": "",
+"forks": 0,
+"language": "TypeScript",
+"name": "cityVille",
+"pushed": "2026-12-02",
+"stars": 0
+},
+{
+"description": "",
+"forks": 0,
+"language": "PHP",
+"name": "app-agente-marcajes",
+"pushed": "2026-11-26",
+"stars": 0
+},
+{
+"description": "",
+"forks": 0,
+"language": null,
+"name": "bomber-2.0",
+"pushed": "2026-11-18",
+"stars": 0
+},
+{
+"description": "",
+"forks": 0,
+"language": "TypeScript",
+"name": "costos-app",
+"pushed": "2026-07-26",
+"stars": 0
+},
+{
+"description": "",
+"forks": 0,
+"language": "Astro",
+"name": "portfolio-gustavo",
+"pushed": "2026-06-22",
+"stars": 0
+},
+{
+"description": "",
+"forks": 0,
+"language": "CSS",
+"name": "taqueria-mexico",
+"pushed": "2026-02-10",
+"stars": 0
+},
+{
+"description": "",
+"forks": 0,
+"language": "PHP",
+"name": "inventario-app",
+"pushed": "2025-08-07",
+"stars": 0
+},
+{
+"description": "",
+"forks": 0,
+"language": "PHP",
+"name": "livewire-app",
+"pushed": "2025-06-09",
+"stars": 0
+},
+{
+"description": "",
+"forks": 0,
+"language": "PHP",
+"name": "arfe-lab-v3",
+"pushed": "2024-10-06",
+"stars": 0
+},
+{
+"description": "Aplicativo Web para Laboratorio Clínico desarrollado en la Laravel",
+"forks": 0,
+"language": "PHP",
+"name": "BioSoft.1",
+"pushed": "2022-01-23",
+"stars": 0
+},
+{
+"description": "Sistema Sanciones UNAG",
+"forks": 0,
+"language": "PHP",
+"name": "system_sanction_unag",
+"pushed": "2021-03-10",
+"stars": 0
+},
+{
+"description": "Sistema de Sanciones UNAG",
+"forks": 0,
+"language": null,
+"name": "sistema_sanciones",
+"pushed": "2021-02-09",
+"stars": 0
+},
+{
+"description": "Proyecto de Programación de Negocios",
+"forks": 0,
+"language": null,
+"name": "programacion_negocios-proyecto",
+"pushed": "2020-05-30",
+"stars": 0
+},
+{
+"description": "",
+"forks": 0,
+"language": null,
+"name": "Proyecto",
+"pushed": "2019-08-20",
+"stars": 0
+}
+],
+"reviews_last_year": 0,
+"website": ""
+},
 "Gdiazdiaz": {
 "avatar": "https://avatars.githubusercontent.com/u/114549019?u=802da6335be895dbb9ec06a61b298093eef0f8f3&v=4",
 "bio": "Hi! My name is Glenda and I’m a Full Stack Developer, I love JS, Python, MySql, and playing guitar! I'm open to new opportunities if you want to reach out.",
@@ -49769,6 +49963,11 @@
 "repos": [],
 "reviews_last_year": 0,
 "website": "https://amimsped.blogspot.com"
+},
+"Gran0": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "Gran0",
+"skip": true
 },
 "Grosbin2025": {
 "avatar": "https://avatars.githubusercontent.com/u/242738521?u=31f34151b07e45a1f032ce9ccec1ee3c61f06ecd&v=4",
@@ -51713,6 +51912,41 @@
 "language": "JavaScript",
 "name": "juego-secreto",
 "pushed": "2024-02-06",
+"stars": 0
+}
+],
+"reviews_last_year": 0,
+"website": ""
+},
+"HamlettGamez": {
+"avatar": "https://avatars.githubusercontent.com/u/106714595?v=4",
+"bio": "Soy estudiantes de la carrera de Lic. Informatica Administrativa en la UNAH Valle de Sula\r\nTengo 22 años de edad",
+"city": "Tela",
+"company": "",
+"created": "2022-06-02",
+"external": [],
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"followers": 0,
+"location": "Tela/Atlantida",
+"login": "HamlettGamez",
+"merged_prs_total": 0,
+"name": "Hamlett Antonio Gamez Perez",
+"public_repos": 2,
+"repos": [
+{
+"description": "",
+"forks": 0,
+"language": null,
+"name": "Tarea2",
+"pushed": "2022-06-08",
+"stars": 0
+},
+{
+"description": "",
+"forks": 1,
+"language": "C++",
+"name": "cpp",
+"pushed": "2022-08-17",
 "stars": 0
 }
 ],
@@ -55647,6 +55881,11 @@
 "reviews_last_year": 0,
 "website": ""
 },
+"ItzSant": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "ItzSant",
+"skip": true
+},
 "Ivan-Cerbellon": {
 "avatar": "https://avatars.githubusercontent.com/u/212940319?u=469f402376604cfb0736232594cd73f28cfa7a2a&v=4",
 "bio": "",
@@ -58365,6 +58604,11 @@
 "reviews_last_year": 0,
 "website": ""
 },
+"JLHM1998": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "JLHM1998",
+"skip": true
+},
 "JMComponents": {
 "avatar": "https://avatars.githubusercontent.com/u/159521107?u=aad5f02da88633d473125589b27efb1f0697ab10&v=4",
 "bio": "",
@@ -59239,6 +59483,11 @@
 "JSMDevs-Coder": {
 "fetched": "2026-12-09T04:47:11.929619+00:00",
 "login": "JSMDevs-Coder",
+"skip": true
+},
+"JUANPACEDANOPILLACA": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "JUANPACEDANOPILLACA",
 "skip": true
 },
 "JUNIOR0005": {
@@ -62779,6 +63028,11 @@
 "reviews_last_year": 0,
 "website": "https://linktr.ee/javier_lopez"
 },
+"JavierAnthonyUS": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "JavierAnthonyUS",
+"skip": true
+},
 "JavierPineda97": {
 "avatar": "https://avatars.githubusercontent.com/u/79386430?u=da92af8256e1cb5efddaeed0af1a7c641dac9b42&v=4",
 "bio": "",
@@ -63145,6 +63399,11 @@
 ],
 "reviews_last_year": 0,
 "website": ""
+},
+"JeSam2514": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "JeSam2514",
+"skip": true
 },
 "JeanlucBoquin": {
 "avatar": "https://avatars.githubusercontent.com/u/47694456?u=633af997d2a246d1c4f173b0f447ce20cb4a5d1a&v=4",
@@ -65393,6 +65652,11 @@
 ],
 "reviews_last_year": 0,
 "website": ""
+},
+"JhansAscencio": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "JhansAscencio",
+"skip": true
 },
 "Jimmy07-7": {
 "avatar": "https://avatars.githubusercontent.com/u/283181431?u=defc2b3e1f480319f9c164c7d013da8202472deb&v=4",
@@ -68432,6 +68696,11 @@
 "reviews_last_year": 0,
 "website": "https://portafolio-jorge-meraz.vercel.app/"
 },
+"JorgeRojas827": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "JorgeRojas827",
+"skip": true
+},
 "JorgeVarela960": {
 "avatar": "https://avatars.githubusercontent.com/u/175781271?u=11d745c3e59dd0f329c5b694d60fbf298a20a6d1&v=4",
 "bio": "Estudiante de Ingeniería en Computación en la Universidad Tecnológica de Honduras (UTH), con formación técnica en Informática y conocimientos en programación, b",
@@ -70273,6 +70542,11 @@
 ],
 "reviews_last_year": 0,
 "website": ""
+},
+"Joseph0207": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "Joseph0207",
+"skip": true
 },
 "Josesalinas111222": {
 "avatar": "https://avatars.githubusercontent.com/u/21047615?u=b3f96bd57eb1ac6c049202290f3773b9507c0918&v=4",
@@ -72331,6 +72605,11 @@
 "reviews_last_year": 0,
 "website": "https://www.linkedin.com/in/juan-ayestas/"
 },
+"JuanFerraz10": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "JuanFerraz10",
+"skip": true
+},
 "JuanHashimoto": {
 "avatar": "https://avatars.githubusercontent.com/u/88066190?u=f8233f5e3bdb41b923ea34b2f1fc92d9ceaf4138&v=4",
 "bio": "",
@@ -73310,6 +73589,11 @@
 ],
 "reviews_last_year": 0,
 "website": ""
+},
+"JustJuulia": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "JustJuulia",
+"skip": true
 },
 "JustPreo": {
 "avatar": "https://avatars.githubusercontent.com/u/154357602?u=43b749687fc657530ecbec865738cf6fae480a2f&v=4",
@@ -80592,6 +80876,73 @@
 "reviews_last_year": 0,
 "website": ""
 },
+"LindaFunes": {
+"avatar": "https://avatars.githubusercontent.com/u/190055438?u=58469acd45ae2ed4ffc4078ce3ed4b089d49fe88&v=4",
+"bio": "",
+"city": "Honduras",
+"company": "",
+"created": "2024-11-29",
+"external": [],
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"followers": 0,
+"location": "Morazan,Yoro",
+"login": "LindaFunes",
+"merged_prs_total": 0,
+"name": "Comercial La Famosa",
+"public_repos": 6,
+"repos": [
+{
+"description": "",
+"forks": 0,
+"language": "CSS",
+"name": "org",
+"pushed": "2024-11-30",
+"stars": 0
+},
+{
+"description": "",
+"forks": 0,
+"language": null,
+"name": "web",
+"pushed": "2024-11-30",
+"stars": 0
+},
+{
+"description": "ventas",
+"forks": 0,
+"language": "CSS",
+"name": "FamosaFe",
+"pushed": "2024-11-30",
+"stars": 0
+},
+{
+"description": "VENTA DE ARTICULOS ",
+"forks": 0,
+"language": "CSS",
+"name": "TIENDA-LA-FAMOSA",
+"pushed": "2024-11-29",
+"stars": 0
+},
+{
+"description": "lapaginawebdel momento",
+"forks": 0,
+"language": null,
+"name": "mipaginaweb",
+"pushed": "2024-11-29",
+"stars": 0
+},
+{
+"description": "Asi soy Yo",
+"forks": 0,
+"language": "HTML",
+"name": "YO",
+"pushed": "2024-11-29",
+"stars": 0
+}
+],
+"reviews_last_year": 0,
+"website": ""
+},
 "LinguaMemeCoin": {
 "avatar": "https://avatars.githubusercontent.com/u/327355427?u=b9d563f6d8734766b53f72cce505eccfea40e206&v=4",
 "bio": "Diferentes Culturas, Una Misma Lingua \r\nMemeCoin Basada En Las Diferentes Culturas Americanas \r\nHecha Con El Fin De Unir No Rugg Pul",
@@ -80626,6 +80977,11 @@
 ],
 "reviews_last_year": 0,
 "website": ""
+},
+"LipeLee23": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "LipeLee23",
+"skip": true
 },
 "LiriRaid": {
 "avatar": "https://avatars.githubusercontent.com/u/172163510?u=1f6d945bc706510636bf7111fd191aa8642262b3&v=4",
@@ -86208,6 +86564,11 @@
 "reviews_last_year": 0,
 "website": ""
 },
+"MaksimPlotnikov": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "MaksimPlotnikov",
+"skip": true
+},
 "MalcomMedina": {
 "avatar": "https://avatars.githubusercontent.com/u/48537566?u=a36e826a744a256124b7b54e1ac0f7a88c4d3b5a&v=4",
 "bio": "Building ideas into reality @MindsetGx-Official-Organization 🚀\r\nPassionate about clean code, innovation, and limitless technology.\r\n“Mindset is the limit.”",
@@ -89241,6 +89602,11 @@
 "reviews_last_year": 0,
 "website": "sodexhn.com"
 },
+"MateoLope": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "MateoLope",
+"skip": true
+},
 "MauriJHN": {
 "avatar": "https://avatars.githubusercontent.com/u/12960981?u=d519d21840788ae666d28159cbe320deded9c8c3&v=4",
 "bio": "Techie obsessed with learning and applying emerging concepts.",
@@ -91146,6 +91512,11 @@
 ],
 "reviews_last_year": 0,
 "website": ""
+},
+"Merlin-Hernandez-Cruz": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "Merlin-Hernandez-Cruz",
+"skip": true
 },
 "MetalBoss": {
 "avatar": "https://avatars.githubusercontent.com/u/25493140?u=2b13278d2a4f1a187d0221c1939357144bd327ef&v=4",
@@ -93162,6 +93533,11 @@
 "reviews_last_year": 0,
 "website": ""
 },
+"MisaelS1993": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "MisaelS1993",
+"skip": true
+},
 "Misanthropus": {
 "avatar": "https://avatars.githubusercontent.com/u/5274008?v=4",
 "bio": "",
@@ -94481,6 +94857,11 @@
 "reviews_last_year": 0,
 "website": ""
 },
+"Myfirstproyect": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "Myfirstproyect",
+"skip": true
+},
 "NBardales": {
 "avatar": "https://avatars.githubusercontent.com/u/1316527?v=4",
 "bio": "",
@@ -95131,6 +95512,11 @@
 ],
 "reviews_last_year": 0,
 "website": ""
+},
+"NaokiPK": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "NaokiPK",
+"skip": true
 },
 "NavarretteDev": {
 "avatar": "https://avatars.githubusercontent.com/u/184069989?u=bd2eee527ab6ec4dbcbad83a9ec0fee281c77d87&v=4",
@@ -101770,6 +102156,11 @@
 "reviews_last_year": 0,
 "website": ""
 },
+"Perico22": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "Perico22",
+"skip": true
+},
 "PerlaCacho": {
 "avatar": "https://avatars.githubusercontent.com/u/196104990?v=4",
 "bio": "",
@@ -105812,6 +106203,11 @@
 "reviews_last_year": 0,
 "website": ""
 },
+"RickRum": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "RickRum",
+"skip": true
+},
 "Rickyyssj": {
 "avatar": "https://avatars.githubusercontent.com/u/264330980?u=245dfd84032b7ba3e83d23d3eec92a6ead831108&v=4",
 "bio": "Estudiante de Ingeniería en Informática | Apasionado por Python y desarrollo backend",
@@ -106206,6 +106602,33 @@
 "language": "HTML",
 "name": "Proyectito",
 "pushed": "2026-04-23",
+"stars": 0
+}
+],
+"reviews_last_year": 0,
+"website": ""
+},
+"RobinHoodOfTheCode": {
+"avatar": "https://avatars.githubusercontent.com/u/87512697?u=675b456d0534a96361ada5250d282d52aca7b33f&v=4",
+"bio": "Systems Engineer and Cybersecurity Specialist | Paloalto | Cisco | Fortinet",
+"city": "Tegucigalpa",
+"company": "BANADESA",
+"created": "2021-07-16",
+"external": [],
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"followers": 2,
+"location": "Tegucigalpa, Honduras",
+"login": "RobinHoodOfTheCode",
+"merged_prs_total": 0,
+"name": "Rafael Calix",
+"public_repos": 1,
+"repos": [
+{
+"description": "Portafolio profesional de Rafael Calix (ES/EN)",
+"forks": 0,
+"language": "JavaScript",
+"name": "RobinHoodOfTheCode.github.io",
+"pushed": "2026-12-08",
 "stars": 0
 }
 ],
@@ -113880,6 +114303,11 @@
 "reviews_last_year": 0,
 "website": ""
 },
+"StevenNC23": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "StevenNC23",
+"skip": true
+},
 "Stif24": {
 "avatar": "https://avatars.githubusercontent.com/u/208750180?v=4",
 "bio": "Paul Steven Garcia Varela",
@@ -114650,6 +115078,11 @@
 ],
 "reviews_last_year": 0,
 "website": "https://svetjana666.github.io/"
+},
+"Sxnty": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "Sxnty",
+"skip": true
 },
 "SynthG": {
 "avatar": "https://avatars.githubusercontent.com/u/115956778?u=22b323ff3aad8d21294e323f0c84b63b3ae8ab5e&v=4",
@@ -120912,6 +121345,97 @@
 "name": "",
 "public_repos": 0,
 "repos": [],
+"reviews_last_year": 0,
+"website": ""
+},
+"WatchDog773": {
+"avatar": "https://avatars.githubusercontent.com/u/51092526?u=78bde4eb79fc6ebbe26a52192d9404bb79c05d3d&v=4",
+"bio": "Computing science engineer. Backend and Frontend Developer: NodeJS, C#, Java, Java Script, Kotlin and Python. DBA in: MS SQL Server, mySQL, MongoDB, Firebase...",
+"city": "Marcala",
+"company": "",
+"created": "2019-05-27",
+"external": [
+{
+"language": null,
+"last": "2021-05-11",
+"merged": 1,
+"repo": "desofiw/desofiw",
+"stars": 0
+}
+],
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"followers": 9,
+"location": "Marcala, La Paz",
+"login": "WatchDog773",
+"merged_prs_total": 64,
+"name": "Alessandro Cardona",
+"public_repos": 8,
+"repos": [
+{
+"description": "El puerto del back end esta en el puerto 3005",
+"forks": 0,
+"language": "JavaScript",
+"name": "webSite-YourCourses",
+"pushed": "2021-01-24",
+"stars": 3
+},
+{
+"description": "Extractor de transcripciones de videos",
+"forks": 0,
+"language": "HTML",
+"name": "Romeo.ai",
+"pushed": "2025-11-29",
+"stars": 1
+},
+{
+"description": "",
+"forks": 0,
+"language": "TypeScript",
+"name": "ajcch-xlsx-lite",
+"pushed": "2025-11-29",
+"stars": 1
+},
+{
+"description": "pequeño screen saver en html para una pantalla secundaria",
+"forks": 0,
+"language": "HTML",
+"name": "matrix-ldr-screen-saver",
+"pushed": "2026-05-08",
+"stars": 0
+},
+{
+"description": "",
+"forks": 0,
+"language": "Handlebars",
+"name": "BookBuy22",
+"pushed": "2021-10-26",
+"stars": 0
+},
+{
+"description": "",
+"forks": 1,
+"language": "JavaScript",
+"name": "web-site-negocios-web",
+"pushed": "2023-01-06",
+"stars": 0
+},
+{
+"description": "",
+"forks": 0,
+"language": "Jupyter Notebook",
+"name": "clustering-y-clasificacion",
+"pushed": "2020-04-13",
+"stars": 0
+},
+{
+"description": "",
+"forks": 0,
+"language": "HTML",
+"name": "technology-website",
+"pushed": "2020-04-16",
+"stars": 0
+}
+],
 "reviews_last_year": 0,
 "website": ""
 },
@@ -129812,6 +130336,11 @@
 ],
 "reviews_last_year": 0,
 "website": ""
+},
+"akmalmuhamet-del": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "akmalmuhamet-del",
+"skip": true
 },
 "al3xand3rhc": {
 "avatar": "https://avatars.githubusercontent.com/u/190992782?u=71896791b21b4e94c7189e3aac790aa4f1daa6f8&v=4",
@@ -139386,6 +139915,11 @@
 "reviews_last_year": 0,
 "website": ""
 },
+"armorwood": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "armorwood",
+"skip": true
+},
 "arnoldcoto": {
 "avatar": "https://avatars.githubusercontent.com/u/23583222?v=4",
 "bio": "",
@@ -141576,6 +142110,11 @@
 "balsart": {
 "fetched": "2026-12-09T04:47:11.929619+00:00",
 "login": "balsart",
+"skip": true
+},
+"banysv141076": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "banysv141076",
 "skip": true
 },
 "bare-hn": {
@@ -146204,6 +146743,33 @@
 "reviews_last_year": 0,
 "website": ""
 },
+"carlos070701": {
+"avatar": "https://avatars.githubusercontent.com/u/363391870?v=4",
+"bio": "",
+"city": "Catacamas",
+"company": "INVERSIONES VERSATEX ",
+"created": "2026-12-01",
+"external": [],
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"followers": 0,
+"location": "CATACAMAS, OLANCHO ",
+"login": "carlos070701",
+"merged_prs_total": 0,
+"name": "INVERSIONES VERSATEX ",
+"public_repos": 1,
+"repos": [
+{
+"description": "",
+"forks": 0,
+"language": "HTML",
+"name": "TiendadeRopa",
+"pushed": "2026-12-02",
+"stars": 0
+}
+],
+"reviews_last_year": 0,
+"website": ""
+},
 "carlos160892": {
 "avatar": "https://avatars.githubusercontent.com/u/20560615?u=973c24e6348af14274d2f9c4cd756c98fc5e2800&v=4",
 "bio": "",
@@ -147429,6 +147995,65 @@
 "language": "JavaScript",
 "name": "react-gif-expert",
 "pushed": "2022-12-14",
+"stars": 0
+}
+],
+"reviews_last_year": 0,
+"website": ""
+},
+"carlosirias": {
+"avatar": "https://avatars.githubusercontent.com/u/28666777?v=4",
+"bio": "Estudiante de la carrera de ingeniería en ciencias de la computación.\r\nTratando de aprender algo nuevo cada día.",
+"city": "Catacamas",
+"company": "",
+"created": "2017-05-13",
+"external": [],
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"followers": 3,
+"location": "Catacamas,Olancho",
+"login": "carlosirias",
+"merged_prs_total": 0,
+"name": "Carlos Irias",
+"public_repos": 5,
+"repos": [
+{
+"description": "blog on django , based on the tutorials the net ninja",
+"forks": 0,
+"language": "Python",
+"name": "blog",
+"pushed": "2018-11-12",
+"stars": 0
+},
+{
+"description": "django votes tutorial",
+"forks": 0,
+"language": "Python",
+"name": "votes",
+"pushed": "2018-11-10",
+"stars": 0
+},
+{
+"description": "portafolio personal",
+"forks": 0,
+"language": "CSS",
+"name": "portafolio",
+"pushed": "2018-05-25",
+"stars": 0
+},
+{
+"description": "Te dice cuantas horas faltan de tu practica y los dias.",
+"forks": 0,
+"language": "JavaScript",
+"name": "Practica",
+"pushed": "2018-02-20",
+"stars": 0
+},
+{
+"description": "Un proyecto de prueba en github.",
+"forks": 0,
+"language": "JavaScript",
+"name": "calendario-devCode",
+"pushed": "2017-08-17",
 "stars": 0
 }
 ],
@@ -157398,6 +158023,11 @@
 "reviews_last_year": 1,
 "website": ""
 },
+"cyberfrancis99": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "cyberfrancis99",
+"skip": true
+},
 "czbox2000": {
 "avatar": "https://avatars.githubusercontent.com/u/57333240?v=4",
 "bio": "aprendiendo...",
@@ -166995,6 +167625,11 @@
 "reviews_last_year": 0,
 "website": "www.itproshn.com"
 },
+"devrenato56": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "devrenato56",
+"skip": true
+},
 "devssthn": {
 "avatar": "https://avatars.githubusercontent.com/u/86372204?v=4",
 "bio": "DEV SST",
@@ -168208,6 +168843,11 @@
 "repos": [],
 "reviews_last_year": 0,
 "website": ""
+},
+"dj-jaab": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "dj-jaab",
+"skip": true
 },
 "djag07907": {
 "avatar": "https://avatars.githubusercontent.com/u/70470536?u=5db68d1ee0a745bc45597039a8a161a97eead483&v=4",
@@ -171129,6 +171769,11 @@
 "reviews_last_year": 0,
 "website": ""
 },
+"drhiidden": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "drhiidden",
+"skip": true
+},
 "drosalesm": {
 "avatar": "https://avatars.githubusercontent.com/u/29002733?u=5f362a315d48f27a79f41982d1b93f81175718e8&v=4",
 "bio": "",
@@ -173364,6 +174009,11 @@
 "reviews_last_year": 0,
 "website": ""
 },
+"edwinaltuna23": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "edwinaltuna23",
+"skip": true
+},
 "edwingarciahn": {
 "avatar": "https://avatars.githubusercontent.com/u/49164910?u=9ea48303fcd72fd0e5617b9365b3a54415728624&v=4",
 "bio": "I work on development projects as a team leader and software architect. Programmer for many years.",
@@ -174400,6 +175050,24 @@
 ],
 "reviews_last_year": 0,
 "website": ""
+},
+"eg8311533-EGCD": {
+"avatar": "https://avatars.githubusercontent.com/u/345993461?v=4",
+"bio": "EGCD... \r\nMe he dedicado a esto hace poco mas de un año el cual no me gusta hacerlo publicamente por que estoy en eato gravias a Dios y somo los unicosolimpoD.F",
+"city": "Honduras",
+"company": "EGCD...",
+"created": "2026-10-21",
+"external": [],
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"followers": 0,
+"location": "Literal mente estamoa gracias a Dios en todo el mundo y universo amén...",
+"login": "eg8311533-EGCD",
+"merged_prs_total": 0,
+"name": "Erik gonzalez cabrera ",
+"public_repos": 0,
+"repos": [],
+"reviews_last_year": 0,
+"website": "Solo en tu mente cuerpo y alma corazon lo encontraras amén. Todas las reapuestas y ayidas que Dios manda olimpoD.F..."
 },
 "egaray-koala": {
 "avatar": "https://avatars.githubusercontent.com/u/219005589?u=352c63b471c03d4b2e0a8483bad856cb63378b2a&v=4",
@@ -177539,6 +178207,11 @@
 "reviews_last_year": 0,
 "website": ""
 },
+"enriquerdev": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "enriquerdev",
+"skip": true
+},
 "enuila1325": {
 "avatar": "https://avatars.githubusercontent.com/u/64881085?u=25875f1cb0e263e3bb0aff952913cd3151477d05&v=4",
 "bio": "Computer Science engineer.\r\n\r\nMusician since birth, sports enthusiastic and with that little bit of gamer we all have inside.",
@@ -178703,6 +179376,11 @@
 ],
 "reviews_last_year": 0,
 "website": ""
+},
+"ermindev": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "ermindev",
+"skip": true
 },
 "ernestomoncada14": {
 "avatar": "https://avatars.githubusercontent.com/u/123714290?u=c3df948fd3fcffe89f5ef9898ebef141ff341cc0&v=4",
@@ -181578,6 +182256,11 @@
 ],
 "reviews_last_year": 0,
 "website": ""
+},
+"fedelibar": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "fedelibar",
+"skip": true
 },
 "felixfuego": {
 "avatar": "https://avatars.githubusercontent.com/u/34345958?v=4",
@@ -188076,6 +188759,11 @@
 ],
 "reviews_last_year": 0,
 "website": ""
+},
+"gldnratio": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "gldnratio",
+"skip": true
 },
 "glemarketing": {
 "avatar": "https://avatars.githubusercontent.com/u/277315420?v=4",
@@ -195072,6 +195760,11 @@
 "reviews_last_year": 0,
 "website": ""
 },
+"icastillodev": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "icastillodev",
+"skip": true
+},
 "ideras": {
 "avatar": "https://avatars.githubusercontent.com/u/2228133?u=62c33ce16a076f6902609444d2c81dafa0e76971&v=4",
 "bio": "",
@@ -195625,6 +196318,11 @@
 ],
 "reviews_last_year": 0,
 "website": ""
+},
+"iiamfabz": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "iiamfabz",
+"skip": true
 },
 "ilich-garcia": {
 "avatar": "https://avatars.githubusercontent.com/u/25255563?u=2ae4f04f779609c2cbc8fbcc7fbe0feabb3228b3&v=4",
@@ -202388,6 +203086,11 @@
 "reviews_last_year": 0,
 "website": ""
 },
+"jantons25": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "jantons25",
+"skip": true
+},
 "jarguetam": {
 "avatar": "https://avatars.githubusercontent.com/u/64395740?u=63f0d114b8afcca5c219be42ca5560ae180186a7&v=4",
 "bio": "Full Stack Developer",
@@ -202722,6 +203425,11 @@
 ],
 "reviews_last_year": 0,
 "website": ""
+},
+"javierocaru-cyber": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "javierocaru-cyber",
+"skip": true
 },
 "javyer12": {
 "avatar": "https://avatars.githubusercontent.com/u/70788090?u=4cc054091f0760dafafec3ad3538c24d98255af9&v=4",
@@ -207593,6 +208301,11 @@
 "reviews_last_year": 0,
 "website": ""
 },
+"jenniferlopezsa": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "jenniferlopezsa",
+"skip": true
+},
 "jepon26": {
 "avatar": "https://avatars.githubusercontent.com/u/87958391?u=fc91724ed9500fe84c6cbb5491e2ce8dce2f642c&v=4",
 "bio": "Passionate about continuous learning and I am interested in new technologies and innovations.",
@@ -210294,6 +211007,11 @@
 "reviews_last_year": 0,
 "website": ""
 },
+"jjah37": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "jjah37",
+"skip": true
+},
 "jjurbina85": {
 "avatar": "https://avatars.githubusercontent.com/u/89596956?u=1622e636ddef2f101da288834fdb50e630f3dc34&v=4",
 "bio": "Gerente de Tecnologia e Innovacion",
@@ -211215,6 +211933,11 @@
 ],
 "reviews_last_year": 0,
 "website": "cornejonet.wordpress.net"
+},
+"jninanya": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "jninanya",
+"skip": true
 },
 "jnzelaya": {
 "avatar": "https://avatars.githubusercontent.com/u/23219018?u=5d18667227f7b5761477853c86c063e7bc54f455&v=4",
@@ -214291,6 +215014,11 @@
 "reviews_last_year": 0,
 "website": ""
 },
+"jose-alban": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "jose-alban",
+"skip": true
+},
 "jose-ramos-uvi": {
 "avatar": "https://avatars.githubusercontent.com/u/203888168?u=0bdb5a186ba920dad5d16cd82c2ea899575e4983&v=4",
 "bio": "",
@@ -214359,6 +215087,11 @@
 ],
 "reviews_last_year": 0,
 "website": "https://github.com/joseAO-cmd"
+},
+"joseamaya-dev": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "joseamaya-dev",
+"skip": true
 },
 "joseantoniolacayo": {
 "avatar": "https://avatars.githubusercontent.com/u/127553844?u=45f150aa0c1db6e5bdc989f99c3e887793745771&v=4",
@@ -220545,6 +221278,11 @@
 "reviews_last_year": 0,
 "website": ""
 },
+"juan-x-programador12": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "juan-x-programador12",
+"skip": true
+},
 "juan2772carlos": {
 "avatar": "https://avatars.githubusercontent.com/u/64117444?v=4",
 "bio": "",
@@ -221918,6 +222656,11 @@
 "reviews_last_year": 0,
 "website": ""
 },
+"katherindiaz2007-web": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "katherindiaz2007-web",
+"skip": true
+},
 "katherinelozm": {
 "avatar": "https://avatars.githubusercontent.com/u/11138104?u=41ce44741524cf958e841ffee67cc855d3851e2d&v=4",
 "bio": "",
@@ -222471,6 +223214,11 @@
 ],
 "reviews_last_year": 0,
 "website": ""
+},
+"kazinaCOS": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "kazinaCOS",
+"skip": true
 },
 "kctoby": {
 "avatar": "https://avatars.githubusercontent.com/u/43656054?u=6614cdbbc0368463d1c8fef2d0982bfd113680f0&v=4",
@@ -233215,6 +233963,81 @@
 "reviews_last_year": 0,
 "website": ""
 },
+"luislagoshtx": {
+"avatar": "https://avatars.githubusercontent.com/u/62708977?u=d6ef36273f04e181475ee4a6e91a1a78f47be2dc&v=4",
+"bio": "Very enthusiastic in learning and applying the new data technologies   ",
+"city": "Honduras",
+"company": "",
+"created": "2020-03-26",
+"external": [],
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"followers": 1,
+"location": "Santa Rita, Yoro",
+"login": "luislagoshtx",
+"merged_prs_total": 0,
+"name": "Luis Fernando Lagos Bonilla",
+"public_repos": 7,
+"repos": [
+{
+"description": "Project on extracting data uploading it into blob storage and creating dashboard on tableu",
+"forks": 0,
+"language": "Jupyter Notebook",
+"name": "AzureSuperstore",
+"pushed": "2023-05-25",
+"stars": 0
+},
+{
+"description": "Amazon Data scraping using BeautifulSoup and Pandas",
+"forks": 0,
+"language": "Jupyter Notebook",
+"name": "AmazonScraping",
+"pushed": "2023-05-25",
+"stars": 0
+},
+{
+"description": "Data cleaning project",
+"forks": 0,
+"language": "Jupyter Notebook",
+"name": "Data-Cleaning",
+"pushed": "2023-05-10",
+"stars": 0
+},
+{
+"description": "Project based on using uber raw data from NYC",
+"forks": 0,
+"language": "Jupyter Notebook",
+"name": "uber-mage-project",
+"pushed": "2023-05-10",
+"stars": 0
+},
+{
+"description": "FrontEnd y Backend",
+"forks": 0,
+"language": "JavaScript",
+"name": "NicHN",
+"pushed": "2021-11-16",
+"stars": 0
+},
+{
+"description": "",
+"forks": 0,
+"language": "JavaScript",
+"name": "Dashboard",
+"pushed": "2021-06-29",
+"stars": 0
+},
+{
+"description": "",
+"forks": 0,
+"language": null,
+"name": "lagoshn",
+"pushed": "2020-07-11",
+"stars": 0
+}
+],
+"reviews_last_year": 0,
+"website": ""
+},
 "luismme": {
 "avatar": "https://avatars.githubusercontent.com/u/38476841?v=4",
 "bio": "",
@@ -236207,6 +237030,41 @@
 "reviews_last_year": 0,
 "website": "https://me.marioxe301.dev/"
 },
+"marisolburgos18": {
+"avatar": "https://avatars.githubusercontent.com/u/30482254?u=53a73bbd65983d2ef9b0d779d7ecef3e48ba1190&v=4",
+"bio": "One Direction <3",
+"city": "Honduras",
+"company": "",
+"created": "2017-07-26",
+"external": [],
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"followers": 3,
+"location": "Yoro,yoro",
+"login": "marisolburgos18",
+"merged_prs_total": 0,
+"name": "Marisol Burgos :3",
+"public_repos": 2,
+"repos": [
+{
+"description": "",
+"forks": 0,
+"language": "Python",
+"name": "marisol",
+"pushed": "2017-08-25",
+"stars": 0
+},
+{
+"description": "",
+"forks": 0,
+"language": null,
+"name": "institutodespertaryoreno",
+"pushed": "2017-07-26",
+"stars": 0
+}
+],
+"reviews_last_year": 0,
+"website": ""
+},
 "markosaav": {
 "avatar": "https://avatars.githubusercontent.com/u/13307510?v=4",
 "bio": "",
@@ -237673,6 +238531,11 @@
 "reviews_last_year": 0,
 "website": "https://www.instagram.com/mavtobar"
 },
+"maxeq-stack": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "maxeq-stack",
+"skip": true
+},
 "maxflorex": {
 "avatar": "https://avatars.githubusercontent.com/u/55513149?u=4cb72b743e46208fcdfce7738ad48acade382adf&v=4",
 "bio": "Software Developer",
@@ -238582,6 +239445,11 @@
 ],
 "reviews_last_year": 0,
 "website": "https://www.linkedin.com/in/mayra-salazar-a3836710a/"
+},
+"mel3ooo": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "mel3ooo",
+"skip": true
 },
 "melvincedillo": {
 "avatar": "https://avatars.githubusercontent.com/u/81791154?u=0e585f77350a9492823d0a82113aaef8545f24b7&v=4",
@@ -243535,6 +244403,11 @@
 "reviews_last_year": 0,
 "website": "asi.hn"
 },
+"mrSanchezJr": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "mrSanchezJr",
+"skip": true
+},
 "mrcarlomarcello": {
 "avatar": "https://avatars.githubusercontent.com/u/98906602?u=f597ced9c7889e042236a0ea4470cc618c342f90&v=4",
 "bio": "Mechatronics Engineer,\r\nC.S. Student,\r\nMaster's Degree in Finance",
@@ -246851,6 +247724,33 @@
 "reviews_last_year": 0,
 "website": "http://www.nervess.cat/"
 },
+"nerymurillohn": {
+"avatar": "https://avatars.githubusercontent.com/u/225522231?u=30fb724457a312224491bfd6ebe3d9bb92f10c1a&v=4",
+"bio": "Honduran and businessman. GM Forestal MT: Exporting Batana Oil, Herbs, Stingless Honey.",
+"city": "Honduras",
+"company": "",
+"created": "2025-08-09",
+"external": [],
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"followers": 0,
+"location": "San Francisco de la Paz, Olancho",
+"login": "nerymurillohn",
+"merged_prs_total": 2,
+"name": "Nery Samuel Murillo",
+"public_repos": 1,
+"repos": [
+{
+"description": "",
+"forks": 0,
+"language": "Python",
+"name": "forestal-mt-suite",
+"pushed": "2025-11-11",
+"stars": 0
+}
+],
+"reviews_last_year": 0,
+"website": ""
+},
 "nerymurillohnd": {
 "avatar": "https://avatars.githubusercontent.com/u/248408027?u=9b56edd5a0247442ebff49e7259d2dc8be93d05a&v=4",
 "bio": "Manager | Forestal MT",
@@ -247835,6 +248735,11 @@
 ],
 "reviews_last_year": 0,
 "website": "https://www.nietojose.com"
+},
+"nilojuan": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "nilojuan",
+"skip": true
 },
 "niriveralhn": {
 "avatar": "https://avatars.githubusercontent.com/u/245634107?u=c9a3fdf39300acb4a7e7519c47624165c5b02f4f&v=4",
@@ -249308,6 +250213,41 @@
 "reviews_last_year": 0,
 "website": ""
 },
+"obioranwokoye": {
+"avatar": "https://avatars.githubusercontent.com/u/38928115?u=082ea68160846ec1a987e2f8b27a4f4c694a1ed6&v=4",
+"bio": "AI applications enthusiast for Energy, Lean Six Sigma, and industrials. ",
+"city": "Honduras",
+"company": "",
+"created": "2018-05-02",
+"external": [],
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"followers": 0,
+"location": "New Yoro",
+"login": "obioranwokoye",
+"merged_prs_total": 1,
+"name": "Obi",
+"public_repos": 2,
+"repos": [
+{
+"description": "for testing git",
+"forks": 0,
+"language": null,
+"name": "test-git",
+"pushed": "2018-05-07",
+"stars": 0
+},
+{
+"description": "Git test repository",
+"forks": 0,
+"language": null,
+"name": "hello-world",
+"pushed": "2018-05-07",
+"stars": 0
+}
+],
+"reviews_last_year": 0,
+"website": ""
+},
 "oblandonhn": {
 "avatar": "https://avatars.githubusercontent.com/u/107277560?u=33c0858e664024d35b83981ce5b58f854f0e83a5&v=4",
 "bio": "",
@@ -249510,6 +250450,11 @@
 "repos": [],
 "reviews_last_year": 0,
 "website": ""
+},
+"oihm100507mmcvrra2-png": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "oihm100507mmcvrra2-png",
+"skip": true
 },
 "ojfigueroa": {
 "avatar": "https://avatars.githubusercontent.com/u/170592693?u=d53e795c98b1f7f1dacaffd785f091b434f84235&v=4",
@@ -253498,6 +254443,11 @@
 "repos": [],
 "reviews_last_year": 0,
 "website": ""
+},
+"pwywback": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "pwywback",
+"skip": true
 },
 "pxg1": {
 "avatar": "https://avatars.githubusercontent.com/u/96611506?v=4",
@@ -260116,6 +261066,33 @@
 "reviews_last_year": 0,
 "website": ""
 },
+"rogry26": {
+"avatar": "https://avatars.githubusercontent.com/u/114202802?u=3e3c2d228ff7abadf123543fd744c12d6cf5e660&v=4",
+"bio": "",
+"city": "Honduras",
+"company": "Secretaría de Educación",
+"created": "2022-09-23",
+"external": [],
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"followers": 0,
+"location": "Honduras",
+"login": "rogry26",
+"merged_prs_total": 0,
+"name": "Rodrigo.Varela",
+"public_repos": 1,
+"repos": [
+{
+"description": "Muestra",
+"forks": 0,
+"language": "HTML",
+"name": "dgmedemo.github.io",
+"pushed": "2026-12-07",
+"stars": 0
+}
+],
+"reviews_last_year": 0,
+"website": ""
+},
 "rojashd": {
 "avatar": "https://avatars.githubusercontent.com/u/104121245?u=695e0949bc42891efe3a056b721659a5838cb509&v=4",
 "bio": "",
@@ -263504,6 +264481,11 @@
 ],
 "reviews_last_year": 0,
 "website": "https://www.linkedin.com/in/sandypalmahn/"
+},
+"santhersantiago356-design": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "santhersantiago356-design",
+"skip": true
 },
 "sapplopez57-eng": {
 "avatar": "https://avatars.githubusercontent.com/u/261801994?u=c792c7957549f192ecc3123a74c0237173dbe072&v=4",
@@ -267908,6 +268890,11 @@
 "reviews_last_year": 0,
 "website": ""
 },
+"slurpo": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "slurpo",
+"skip": true
+},
 "smd33zy": {
 "avatar": "https://avatars.githubusercontent.com/u/42651853?u=2c90a71e013838d817a62f23d4403188e34172bc&v=4",
 "bio": "junior developer java,swift",
@@ -268164,6 +269151,11 @@
 ],
 "reviews_last_year": 0,
 "website": ""
+},
+"snaffi": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "snaffi",
+"skip": true
 },
 "sofiaalejandra01": {
 "avatar": "https://avatars.githubusercontent.com/u/87484989?u=33045b364329eb67f40d3eb42607146a2cd677d7&v=4",
@@ -270611,6 +271603,11 @@
 "reviews_last_year": 0,
 "website": "https://thomaswellenfeld.github.io/"
 },
+"thornchhen": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "thornchhen",
+"skip": true
+},
 "tipicoslaparrillada1-alt": {
 "avatar": "https://avatars.githubusercontent.com/u/239885961?v=4",
 "bio": "@tipicoslaparrillada.com",
@@ -272066,6 +273063,11 @@
 ],
 "reviews_last_year": 0,
 "website": ""
+},
+"uhhhitssaul": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "uhhhitssaul",
+"skip": true
 },
 "ul29": {
 "avatar": "https://avatars.githubusercontent.com/u/38794326?u=f70c04a813de939944a3f9932733fe981f26b9a2&v=4",
@@ -274234,6 +275236,11 @@
 ],
 "reviews_last_year": 0,
 "website": ""
+},
+"victormanuel-12": {
+"fetched": "2026-12-12T16:11:49.977759+00:00",
+"login": "victormanuel-12",
+"skip": true
 },
 "victormekk": {
 "avatar": "https://avatars.githubusercontent.com/u/172457843?u=444ea19ba99ce9faafe989c8c9ec41b29d67ea09&v=4",
