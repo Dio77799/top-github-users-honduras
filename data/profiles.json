@@ -1177,6 +1177,139 @@
 "reviews_last_year": 0,
 "website": "https://fismatymas.wordpress.com/"
 },
+"5ares7": {
+"avatar": "https://avatars.githubusercontent.com/u/261801994?u=c792c7957549f192ecc3123a74c0237173dbe072&v=4",
+"bio": "Tempo",
+"city": "Honduras",
+"company": "",
+"created": "2026-02-15",
+"external": [
+{
+"language": "Python",
+"last": "2026-10-22",
+"merged": 4,
+"repo": "ARES-CORE/hermes-hudui",
+"stars": 1
+},
+{
+"language": "Rust",
+"last": "2026-12-13",
+"merged": 11,
+"repo": "ARES-CORE/opencliwso",
+"stars": 1
+},
+{
+"language": "Python",
+"last": "2026-08-03",
+"merged": 1,
+"repo": "ARES-CORE/MiroFish",
+"stars": 0
+},
+{
+"language": "TypeScript",
+"last": "2026-10-03",
+"merged": 5,
+"repo": "ARES-CORE/oh-my-claudecode",
+"stars": 0
+},
+{
+"language": "JavaScript",
+"last": "2026-05-30",
+"merged": 1,
+"repo": "ARES-CORE/three.js",
+"stars": 0
+},
+{
+"language": "JavaScript",
+"last": "2026-10-02",
+"merged": 1,
+"repo": "Desarrollo-VIMM-UDH/pyt_postgrado",
+"stars": 0
+},
+{
+"language": "JavaScript",
+"last": "2026-11-15",
+"merged": 1,
+"repo": "oacoello/plataforma-esoe",
+"stars": 0
+}
+],
+"fetched": "2026-12-15T02:05:50.667017+00:00",
+"followers": 7,
+"location": "Honduras ",
+"login": "5ares7",
+"merged_prs_total": 62,
+"name": "Orlin Gomez",
+"public_repos": 8,
+"repos": [
+{
+"description": "Revisor de estilo: codigo sin comentarios ni terminos no permitidos",
+"forks": 0,
+"language": null,
+"name": "guardia-estilo",
+"pushed": "2026-11-21",
+"stars": 0
+},
+{
+"description": "Public Perseus Vault memory-loop demo with a browser-scoped sandbox.",
+"forks": 0,
+"language": "HTML",
+"name": "perseus-v01lt",
+"pushed": "2026-09-14",
+"stars": 0
+},
+{
+"description": "Exercise: Introduction to GitHub",
+"forks": 0,
+"language": null,
+"name": "skills-introduction-",
+"pushed": "2026-09-26",
+"stars": 0
+},
+{
+"description": "Exercise: Introduction to GitHub",
+"forks": 0,
+"language": null,
+"name": "skills-introduction-to-github3",
+"pushed": "2026-09-26",
+"stars": 0
+},
+{
+"description": "",
+"forks": 0,
+"language": "Python",
+"name": "graphofhis",
+"pushed": "2026-08-03",
+"stars": 0
+},
+{
+"description": "",
+"forks": 0,
+"language": null,
+"name": "sapplopez57-eng.github.io",
+"pushed": "2026-07-02",
+"stars": 0
+},
+{
+"description": "Claude Opus 4.6 + GLM 5.1 Cloud in a single Claude Code session. OAuth-preserving proxy, automatic model switching, four Opus-grade GLM    subagents. No API key needed. ",
+"forks": 0,
+"language": "Shell",
+"name": "claude-ollama-dual",
+"pushed": "2026-05-23",
+"stars": 0
+},
+{
+"description": "Sistema operativo de consciencia personal con bioquímica simulada, memoria vectorial SQLite+FTS5 y router LLM híbrido (Ollama/Groq). IA nativa para ingeniería militar y simbiosis cognitiva.",
+"forks": 0,
+"language": "Python",
+"name": "genesyx",
+"pushed": "2026-10-09",
+"stars": 0
+}
+],
+"reviews_last_year": 3,
+"website": "https://udh.edu.hn"
+},
 "6t92yyy2v8-sudo": {
 "avatar": "https://avatars.githubusercontent.com/u/295911548?v=4",
 "bio": "I am a professor of electrical engineering and a researcher. My areas of interest are renewable energy, engineering education, knowledge management, and product",
@@ -31908,6 +32041,105 @@
 "reviews_last_year": 0,
 "website": ""
 },
+"Dereeck11": {
+"avatar": "https://avatars.githubusercontent.com/u/166455647?v=4",
+"bio": "Ingeniería en Computación (UTH) | Full-Stack (Kotlin/Android, Python/Flask, PHP/MySQL), Power BI, OpenCV & UE5/Python Pipelines",
+"city": "Honduras",
+"company": "UTH - Ingeniería en Computación",
+"created": "2024-04-08",
+"external": [],
+"fetched": "2026-12-15T02:05:50.667017+00:00",
+"followers": 0,
+"location": "Honduras",
+"login": "Dereeck11",
+"merged_prs_total": 0,
+"name": "Dereeck Baruc Laínez Castellanos",
+"public_repos": 10,
+"repos": [
+{
+"description": "Sitio web de portafolio de ingeniería de Dereeck Baruc Laínez Castellanos — desplegado en vivo con GitHub Pages y CI/CD.",
+"forks": 0,
+"language": "HTML",
+"name": "Dereeck11.github.io",
+"pushed": "2026-12-14",
+"stars": 0
+},
+{
+"description": "Cliente Android nativo en Java (OkHttp) + API REST PHP MVC (PDO) para gestión CRUD de estudiantes, con colección Postman, script CLI de migración bcrypt y CI.",
+"forks": 0,
+"language": "Java",
+"name": "Android-Java-PHP-REST-API",
+"pushed": "2026-12-14",
+"stars": 0
+},
+{
+"description": "Plantilla web responsiva data-driven para portafolio académico en HTML5, CSS3 modular y JavaScript Vanilla con partículas Canvas y despliegue continuo en GitHub Pages.",
+"forks": 0,
+"language": "CSS",
+"name": "academic-portfolio-template",
+"pushed": "2026-12-14",
+"stars": 0
+},
+{
+"description": "Perfil profesional de GitHub — Dereeck Baruc Laínez Castellanos (Ingeniería en Computación, UTH)",
+"forks": 0,
+"language": null,
+"name": "Dereeck11",
+"pushed": "2026-12-14",
+"stars": 0
+},
+{
+"description": "Dashboard interactivo en Microsoft Power BI sobre ventas globales de videojuegos (medidas DAX, cross-filtering y segmentadores) + documentación de Data Warehouse y modelado dimensional.",
+"forks": 0,
+"language": null,
+"name": "PowerBI-Global-VideoGame-Sales",
+"pushed": "2026-12-14",
+"stars": 0
+},
+{
+"description": "Cuadernos Jupyter de Visión por Computadora en Python y OpenCV: procesamiento de imágenes, bordes, contornos, template matching y detección de rostros con Haar Cascades.",
+"forks": 0,
+"language": "Jupyter Notebook",
+"name": "Computer-Vision-OpenCV-Labs",
+"pushed": "2026-12-14",
+"stars": 0
+},
+{
+"description": "Videojuego FPS en Unreal Engine 5.7 con motor runtime en Python (9,912 líneas), Object Pooling, Raycast analítico y pipeline procedural 3D/PBR (Blender bpy + NumPy).",
+"forks": 0,
+"language": "Python",
+"name": "Zompick-UE5-Pipeline",
+"pushed": "2026-12-14",
+"stars": 0
+},
+{
+"description": "Sistema web ERP/POS para tienda de repuestos automotrices en PHP MVC nativo + MySQL (PDO), carga parcial SPA AJAX, protección CSRF, arqueo de caja y auditoría.",
+"forks": 0,
+"language": "PHP",
+"name": "ApexParts-ERP-POS",
+"pushed": "2026-12-14",
+"stars": 0
+},
+{
+"description": "Sistema web de gestión para barbería en Python/Flask + SQLite endurecido con OWASP (CSP nonce, CSRF, rate-limit HMAC) y respaldos atómicos verificados.",
+"forks": 0,
+"language": "HTML",
+"name": "BarberSoft",
+"pushed": "2026-12-14",
+"stars": 0
+},
+{
+"description": "Sistema integral POS y gestión para concesionario automotriz: App Android nativa (Kotlin) + API REST (PHP/PDO) + MySQL con triggers, vistas y facturación SAR.",
+"forks": 0,
+"language": "Kotlin",
+"name": "SysAutoPOS",
+"pushed": "2026-12-14",
+"stars": 0
+}
+],
+"reviews_last_year": 0,
+"website": "https://dereeck11.github.io/"
+},
 "DerekHGK2001": {
 "avatar": "https://avatars.githubusercontent.com/u/64647856?v=4",
 "bio": "",
@@ -42392,6 +42624,73 @@
 "language": "C#",
 "name": "Minosa-Proyecto-v.1",
 "pushed": "2024-12-19",
+"stars": 0
+}
+],
+"reviews_last_year": 0,
+"website": ""
+},
+"ErmelValarezo": {
+"avatar": "https://avatars.githubusercontent.com/u/234821816?v=4",
+"bio": "Computer Technologies Engineering | IT Support & SysAdmin | Windows Server (AD/GPO), Linux, Proxmox, Docker & MySQL",
+"city": "San Pedro Sula",
+"company": "Independent IT Support",
+"created": "2025-09-27",
+"external": [],
+"fetched": "2026-12-15T02:05:50.667017+00:00",
+"followers": 0,
+"location": "San Pedro Sula, Honduras",
+"login": "ErmelValarezo",
+"merged_prs_total": 0,
+"name": "Ermel Valarezo",
+"public_repos": 6,
+"repos": [
+{
+"description": "MySQL 8.0 relational modeling, reporting queries, and least-privilege examples alongside structured Python fundamentals exercises.",
+"forks": 0,
+"language": "Python",
+"name": "sql-python-practice",
+"pushed": "2026-12-14",
+"stars": 0
+},
+{
+"description": "Windows Server Active Directory (AD DS) lab architecture, OU/GPO baseline documentation, and idempotent PowerShell provisioning scripts.",
+"forks": 0,
+"language": "PowerShell",
+"name": "active-directory-lab",
+"pushed": "2026-12-14",
+"stars": 0
+},
+{
+"description": "Bare-metal Proxmox VE homelab architecture, sanitized Docker Compose stacks (Nextcloud, MariaDB, Redis), Tailscale VPN, and host tuning docs.",
+"forks": 0,
+"language": null,
+"name": "homelab-infrastructure",
+"pushed": "2026-12-14",
+"stars": 0
+},
+{
+"description": "PowerShell diagnostic and asset-inventory scripts for Windows Help Desk and SysAdmin workflows.",
+"forks": 0,
+"language": "PowerShell",
+"name": "windows-it-toolkit",
+"pushed": "2026-12-14",
+"stars": 0
+},
+{
+"description": "",
+"forks": 0,
+"language": null,
+"name": "ErmelValarezo",
+"pushed": "2026-12-15",
+"stars": 0
+},
+{
+"description": "",
+"forks": 0,
+"language": "Python",
+"name": "educore-erp",
+"pushed": "2026-12-01",
 "stars": 0
 }
 ],
@@ -182262,6 +182561,11 @@
 "login": "fedelibar",
 "skip": true
 },
+"feehzin1-ship-it": {
+"fetched": "2026-12-15T02:05:50.667017+00:00",
+"login": "feehzin1-ship-it",
+"skip": true
+},
 "felixfuego": {
 "avatar": "https://avatars.githubusercontent.com/u/34345958?v=4",
 "bio": "",
@@ -264486,139 +264790,6 @@
 "fetched": "2026-12-12T16:11:49.977759+00:00",
 "login": "santhersantiago356-design",
 "skip": true
-},
-"sapplopez57-eng": {
-"avatar": "https://avatars.githubusercontent.com/u/261801994?u=c792c7957549f192ecc3123a74c0237173dbe072&v=4",
-"bio": "Tempo",
-"city": "Honduras",
-"company": "",
-"created": "2026-02-15",
-"external": [
-{
-"language": "Python",
-"last": "2026-10-22",
-"merged": 4,
-"repo": "ARES-CORE/hermes-hudui",
-"stars": 1
-},
-{
-"language": "Rust",
-"last": "2026-12-07",
-"merged": 10,
-"repo": "ARES-CORE/opencliwso",
-"stars": 1
-},
-{
-"language": "Python",
-"last": "2026-08-03",
-"merged": 1,
-"repo": "ARES-CORE/MiroFish",
-"stars": 0
-},
-{
-"language": "TypeScript",
-"last": "2026-10-03",
-"merged": 5,
-"repo": "ARES-CORE/oh-my-claudecode",
-"stars": 0
-},
-{
-"language": "JavaScript",
-"last": "2026-05-30",
-"merged": 1,
-"repo": "ARES-CORE/three.js",
-"stars": 0
-},
-{
-"language": "JavaScript",
-"last": "2026-10-02",
-"merged": 1,
-"repo": "Desarrollo-VIMM-UDH/pyt_postgrado",
-"stars": 0
-},
-{
-"language": "JavaScript",
-"last": "2026-11-15",
-"merged": 1,
-"repo": "oacoello/plataforma-esoe",
-"stars": 0
-}
-],
-"fetched": "2026-12-09T04:47:11.929619+00:00",
-"followers": 7,
-"location": "Honduras ",
-"login": "sapplopez57-eng",
-"merged_prs_total": 59,
-"name": "Orlin Gomez",
-"public_repos": 8,
-"repos": [
-{
-"description": "Revisor de estilo: codigo sin comentarios ni terminos no permitidos",
-"forks": 0,
-"language": null,
-"name": "guardia-estilo",
-"pushed": "2026-11-21",
-"stars": 0
-},
-{
-"description": "Public Perseus Vault memory-loop demo with a browser-scoped sandbox.",
-"forks": 0,
-"language": "HTML",
-"name": "perseus-v01lt",
-"pushed": "2026-09-14",
-"stars": 0
-},
-{
-"description": "Exercise: Introduction to GitHub",
-"forks": 0,
-"language": null,
-"name": "skills-introduction-",
-"pushed": "2026-09-26",
-"stars": 0
-},
-{
-"description": "Exercise: Introduction to GitHub",
-"forks": 0,
-"language": null,
-"name": "skills-introduction-to-github3",
-"pushed": "2026-09-26",
-"stars": 0
-},
-{
-"description": "",
-"forks": 0,
-"language": "Python",
-"name": "graphofhis",
-"pushed": "2026-08-03",
-"stars": 0
-},
-{
-"description": "",
-"forks": 0,
-"language": null,
-"name": "sapplopez57-eng.github.io",
-"pushed": "2026-07-02",
-"stars": 0
-},
-{
-"description": "Claude Opus 4.6 + GLM 5.1 Cloud in a single Claude Code session. OAuth-preserving proxy, automatic model switching, four Opus-grade GLM    subagents. No API key needed. ",
-"forks": 0,
-"language": "Shell",
-"name": "claude-ollama-dual",
-"pushed": "2026-05-23",
-"stars": 0
-},
-{
-"description": "Sistema operativo de consciencia personal con bioquímica simulada, memoria vectorial SQLite+FTS5 y router LLM híbrido (Ollama/Groq). IA nativa para ingeniería militar y simbiosis cognitiva.",
-"forks": 0,
-"language": "Python",
-"name": "genesyx",
-"pushed": "2026-10-09",
-"stars": 0
-}
-],
-"reviews_last_year": 3,
-"website": "https://udh.edu.hn"
 },
 "sarahcastelar": {
 "avatar": "https://avatars.githubusercontent.com/u/38963891?u=65dfa48da4da4b51bb71b231ac238af71e32b928&v=4",
